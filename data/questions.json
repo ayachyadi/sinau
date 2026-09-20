@@ -1,0 +1,2594 @@
+{
+  "metadata": {
+    "title": "Midterm Summative Assessment Test",
+    "school": "MIS Unggulan Al-Fadel",
+    "grade": "First Grade",
+    "academic_year": "2026/2027",
+    "default_time_minutes": 20,
+    "total_subjects": 8,
+    "total_questions": 120,
+    "version": "1.0"
+  },
+  "subjects": [
+    {
+      "id": "subject-01",
+      "name": "Bahasa Indonesia",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "01-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Cara membaca buku yang baik adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "sambil berlari"
+            },
+            {
+              "id": "B",
+              "text": "duduk dengan posisi yang benar dan terang"
+            },
+            {
+              "id": "C",
+              "text": "sambil tiduran di tempat gelap"
+            },
+            {
+              "id": "D",
+              "text": "menutup mata"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "duduk dengan posisi yang benar dan terang"
+        },
+        {
+          "id": "01-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Tanda baca yang digunakan di akhir kalimat tanya adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "."
+            },
+            {
+              "id": "B",
+              "text": "!"
+            },
+            {
+              "id": "C",
+              "text": "?"
+            },
+            {
+              "id": "D",
+              "text": ","
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "?"
+        },
+        {
+          "id": "01-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Kata yang diawali suku kata 'ba-' adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "buku"
+            },
+            {
+              "id": "B",
+              "text": "batu"
+            },
+            {
+              "id": "C",
+              "text": "bola"
+            },
+            {
+              "id": "D",
+              "text": "semua benar"
+            }
+          ],
+          "correct_answer": "D",
+          "correct_answer_text": "semua benar"
+        },
+        {
+          "id": "01-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Kalimat yang merupakan kalimat ajakan adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Jangan berlari!"
+            },
+            {
+              "id": "B",
+              "text": "Ayo kita membaca buku."
+            },
+            {
+              "id": "C",
+              "text": "Siapa namamu?"
+            },
+            {
+              "id": "D",
+              "text": "Saya makan nasi."
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Ayo kita membaca buku."
+        },
+        {
+          "id": "01-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Kalimat perintah yang tepat adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tolong tutup pintu!"
+            },
+            {
+              "id": "B",
+              "text": "Di mana rumahmu?"
+            },
+            {
+              "id": "C",
+              "text": "Saya suka apel."
+            },
+            {
+              "id": "D",
+              "text": "Apakah kamu sehat?"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Tolong tutup pintu!"
+        },
+        {
+          "id": "01-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Sikap yang baik saat berkenalan adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "membelakangi teman"
+            },
+            {
+              "id": "B",
+              "text": "menyebut nama dengan sopan"
+            },
+            {
+              "id": "C",
+              "text": "berteriak"
+            },
+            {
+              "id": "D",
+              "text": "diam saja"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "menyebut nama dengan sopan"
+        },
+        {
+          "id": "01-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Posisi tubuh saat menulis sebaiknya …",
+          "options": [
+            {
+              "id": "A",
+              "text": "membungkuk sekali"
+            },
+            {
+              "id": "B",
+              "text": "terlalu dekat dengan buku"
+            },
+            {
+              "id": "C",
+              "text": "tegak dan nyaman"
+            },
+            {
+              "id": "D",
+              "text": "sambil berbaring"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "tegak dan nyaman"
+        },
+        {
+          "id": "01-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Huruf vokal dalam bahasa Indonesia adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "a, i, u, e, o"
+            },
+            {
+              "id": "B",
+              "text": "b, c, d, f, g"
+            },
+            {
+              "id": "C",
+              "text": "k, l, m, n, p"
+            },
+            {
+              "id": "D",
+              "text": "r, s, t, w, y"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "a, i, u, e, o"
+        },
+        {
+          "id": "01-09",
+          "number": 9,
+          "type": "BS",
+          "question": "Kalimat 'Tolong rapikan meja!' termasuk kalimat perintah.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "01-10",
+          "number": 10,
+          "type": "BS",
+          "question": "Tanda tanya digunakan untuk mengakhiri kalimat berita.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "01-11",
+          "number": 11,
+          "type": "ISIAN",
+          "question": "Lengkapi: Ibu berkata, '___ makan sebelum bermain.'",
+          "options": [],
+          "correct_answer": "ayo",
+          "correct_answer_text": "ayo"
+        },
+        {
+          "id": "01-12",
+          "number": 12,
+          "type": "ISIAN",
+          "question": "Sebutkan satu contoh kata yang dimulai dengan suku kata 'ma-'.",
+          "options": [],
+          "correct_answer": "mata",
+          "correct_answer_text": "mata"
+        },
+        {
+          "id": "01-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Tanda baca pada akhir kalimat berita biasanya adalah tanda …",
+          "options": [],
+          "correct_answer": "titik",
+          "correct_answer_text": "titik"
+        },
+        {
+          "id": "01-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Sebutkan satu contoh sikap sopan saat berkenalan.",
+          "options": [],
+          "correct_answer": "tersenyum",
+          "correct_answer_text": "tersenyum"
+        },
+        {
+          "id": "01-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Apa yang harus dilakukan agar mata tetap sehat saat membaca?",
+          "options": [],
+          "correct_answer": "membaca dengan cahaya cukup",
+          "correct_answer_text": "membaca dengan cahaya cukup"
+        }
+      ]
+    },
+    {
+      "id": "subject-02",
+      "name": "Matematika",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "02-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Lambang bilangan untuk 'delapan' adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "6"
+            },
+            {
+              "id": "B",
+              "text": "7"
+            },
+            {
+              "id": "C",
+              "text": "8"
+            },
+            {
+              "id": "D",
+              "text": "9"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "8"
+        },
+        {
+          "id": "02-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Bilangan setelah 12 adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "10"
+            },
+            {
+              "id": "B",
+              "text": "11"
+            },
+            {
+              "id": "C",
+              "text": "13"
+            },
+            {
+              "id": "D",
+              "text": "14"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "13"
+        },
+        {
+          "id": "02-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Bilangan sebelum 20 adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "18"
+            },
+            {
+              "id": "B",
+              "text": "19"
+            },
+            {
+              "id": "C",
+              "text": "21"
+            },
+            {
+              "id": "D",
+              "text": "22"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "19"
+        },
+        {
+          "id": "02-04",
+          "number": 4,
+          "type": "PG",
+          "question": "5 + 3 = …",
+          "options": [
+            {
+              "id": "A",
+              "text": "6"
+            },
+            {
+              "id": "B",
+              "text": "7"
+            },
+            {
+              "id": "C",
+              "text": "8"
+            },
+            {
+              "id": "D",
+              "text": "9"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "8"
+        },
+        {
+          "id": "02-05",
+          "number": 5,
+          "type": "PG",
+          "question": "9 - 4 = …",
+          "options": [
+            {
+              "id": "A",
+              "text": "4"
+            },
+            {
+              "id": "B",
+              "text": "5"
+            },
+            {
+              "id": "C",
+              "text": "6"
+            },
+            {
+              "id": "D",
+              "text": "7"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "5"
+        },
+        {
+          "id": "02-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Bilangan yang lebih besar adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "7"
+            },
+            {
+              "id": "B",
+              "text": "5"
+            },
+            {
+              "id": "C",
+              "text": "3"
+            },
+            {
+              "id": "D",
+              "text": "2"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "7"
+        },
+        {
+          "id": "02-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Urutan yang benar dari kecil ke besar adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "9, 6, 3"
+            },
+            {
+              "id": "B",
+              "text": "2, 4, 6"
+            },
+            {
+              "id": "C",
+              "text": "8, 5, 1"
+            },
+            {
+              "id": "D",
+              "text": "7, 3, 2"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "2, 4, 6"
+        },
+        {
+          "id": "02-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Urutan 10, 11, 12, … dilanjutkan dengan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "9"
+            },
+            {
+              "id": "B",
+              "text": "13"
+            },
+            {
+              "id": "C",
+              "text": "15"
+            },
+            {
+              "id": "D",
+              "text": "20"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "13"
+        },
+        {
+          "id": "02-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Ada 6 apel. Ditambah 2 apel. Jumlahnya …",
+          "options": [
+            {
+              "id": "A",
+              "text": "7"
+            },
+            {
+              "id": "B",
+              "text": "8"
+            },
+            {
+              "id": "C",
+              "text": "9"
+            },
+            {
+              "id": "D",
+              "text": "10"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "8"
+        },
+        {
+          "id": "02-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Ada 9 balon, 3 pecah. Sisa balon …",
+          "options": [
+            {
+              "id": "A",
+              "text": "5"
+            },
+            {
+              "id": "B",
+              "text": "6"
+            },
+            {
+              "id": "C",
+              "text": "7"
+            },
+            {
+              "id": "D",
+              "text": "8"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "6"
+        },
+        {
+          "id": "02-11",
+          "number": 11,
+          "type": "BS",
+          "question": "14 lebih besar daripada 9.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "02-12",
+          "number": 12,
+          "type": "BS",
+          "question": "7 + 2 = 10.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "02-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Bilangan setelah 18 adalah …",
+          "options": [],
+          "correct_answer": "19",
+          "correct_answer_text": "19"
+        },
+        {
+          "id": "02-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Bilangan sebelum 15 adalah …",
+          "options": [],
+          "correct_answer": "14",
+          "correct_answer_text": "14"
+        },
+        {
+          "id": "02-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "4 + 5 = …",
+          "options": [],
+          "correct_answer": "9",
+          "correct_answer_text": "9"
+        }
+      ]
+    },
+    {
+      "id": "subject-03",
+      "name": "IPA / Science",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "03-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Bagian tubuh untuk melihat adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "telinga"
+            },
+            {
+              "id": "B",
+              "text": "mata"
+            },
+            {
+              "id": "C",
+              "text": "hidung"
+            },
+            {
+              "id": "D",
+              "text": "lidah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "mata"
+        },
+        {
+          "id": "03-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Kita menggunakan telinga untuk …",
+          "options": [
+            {
+              "id": "A",
+              "text": "melihat"
+            },
+            {
+              "id": "B",
+              "text": "mencium"
+            },
+            {
+              "id": "C",
+              "text": "mendengar"
+            },
+            {
+              "id": "D",
+              "text": "merasakan manis"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "mendengar"
+        },
+        {
+          "id": "03-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Hidung membantu kita …",
+          "options": [
+            {
+              "id": "A",
+              "text": "mencium bau"
+            },
+            {
+              "id": "B",
+              "text": "melihat warna"
+            },
+            {
+              "id": "C",
+              "text": "mendengar suara"
+            },
+            {
+              "id": "D",
+              "text": "mengunyah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "mencium bau"
+        },
+        {
+          "id": "03-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Lidah membantu kita mengenali …",
+          "options": [
+            {
+              "id": "A",
+              "text": "warna"
+            },
+            {
+              "id": "B",
+              "text": "rasa"
+            },
+            {
+              "id": "C",
+              "text": "suara"
+            },
+            {
+              "id": "D",
+              "text": "cahaya"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "rasa"
+        },
+        {
+          "id": "03-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Kulit membantu kita merasakan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "sentuhan"
+            },
+            {
+              "id": "B",
+              "text": "lagu"
+            },
+            {
+              "id": "C",
+              "text": "bau"
+            },
+            {
+              "id": "D",
+              "text": "gambar"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "sentuhan"
+        },
+        {
+          "id": "03-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Contoh bau yang menyenangkan bagi sebagian orang adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "bunga"
+            },
+            {
+              "id": "B",
+              "text": "sampah busuk"
+            },
+            {
+              "id": "C",
+              "text": "asap"
+            },
+            {
+              "id": "D",
+              "text": "selokan"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "bunga"
+        },
+        {
+          "id": "03-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Agar mata tetap sehat, kita sebaiknya …",
+          "options": [
+            {
+              "id": "A",
+              "text": "membaca di tempat gelap"
+            },
+            {
+              "id": "B",
+              "text": "menonton sangat dekat"
+            },
+            {
+              "id": "C",
+              "text": "membaca dengan pencahayaan cukup"
+            },
+            {
+              "id": "D",
+              "text": "mengucek mata terus"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "membaca dengan pencahayaan cukup"
+        },
+        {
+          "id": "03-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Cara merawat telinga yang benar adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "memasukkan benda tajam"
+            },
+            {
+              "id": "B",
+              "text": "menjaga kebersihan telinga dengan aman"
+            },
+            {
+              "id": "C",
+              "text": "mendengar suara sangat keras"
+            },
+            {
+              "id": "D",
+              "text": "membiarkan telinga kotor"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "menjaga kebersihan telinga dengan aman"
+        },
+        {
+          "id": "03-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Gigi digunakan untuk …",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengunyah makanan"
+            },
+            {
+              "id": "B",
+              "text": "mendengar"
+            },
+            {
+              "id": "C",
+              "text": "mencium"
+            },
+            {
+              "id": "D",
+              "text": "melihat"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "mengunyah makanan"
+        },
+        {
+          "id": "03-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Makanan yang terlalu pedas dapat membuat lidah terasa …",
+          "options": [
+            {
+              "id": "A",
+              "text": "dingin"
+            },
+            {
+              "id": "B",
+              "text": "pedas"
+            },
+            {
+              "id": "C",
+              "text": "mati rasa selamanya"
+            },
+            {
+              "id": "D",
+              "text": "berbulu"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "pedas"
+        },
+        {
+          "id": "03-11",
+          "number": 11,
+          "type": "BS",
+          "question": "Mencuci tangan sebelum makan membantu menjaga kebersihan tubuh.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "03-12",
+          "number": 12,
+          "type": "BS",
+          "question": "Kita boleh membaca buku di tempat yang sangat gelap.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "03-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Sebutkan satu cara merawat gigi.",
+          "options": [],
+          "correct_answer": "menggosok gigi",
+          "correct_answer_text": "menggosok gigi"
+        },
+        {
+          "id": "03-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Indra untuk mendengar adalah …",
+          "options": [],
+          "correct_answer": "telinga",
+          "correct_answer_text": "telinga"
+        },
+        {
+          "id": "03-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Indra untuk mencium bau adalah …",
+          "options": [],
+          "correct_answer": "hidung",
+          "correct_answer_text": "hidung"
+        }
+      ]
+    },
+    {
+      "id": "subject-04",
+      "name": "Bahasa Inggris",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "04-01",
+          "number": 1,
+          "type": "PG",
+          "question": "'Good morning' means …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Selamat malam"
+            },
+            {
+              "id": "B",
+              "text": "Selamat pagi"
+            },
+            {
+              "id": "C",
+              "text": "Selamat tinggal"
+            },
+            {
+              "id": "D",
+              "text": "Terima kasih"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Selamat pagi"
+        },
+        {
+          "id": "04-02",
+          "number": 2,
+          "type": "PG",
+          "question": "'Hello' is used to …",
+          "options": [
+            {
+              "id": "A",
+              "text": "greet someone"
+            },
+            {
+              "id": "B",
+              "text": "say goodbye"
+            },
+            {
+              "id": "C",
+              "text": "ask the time only"
+            },
+            {
+              "id": "D",
+              "text": "say sorry"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "greet someone"
+        },
+        {
+          "id": "04-03",
+          "number": 3,
+          "type": "PG",
+          "question": "The correct answer to 'What is your name?' is …",
+          "options": [
+            {
+              "id": "A",
+              "text": "I am seven."
+            },
+            {
+              "id": "B",
+              "text": "My name is Ali."
+            },
+            {
+              "id": "C",
+              "text": "Good night."
+            },
+            {
+              "id": "D",
+              "text": "Thank you."
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "My name is Ali."
+        },
+        {
+          "id": "04-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Which one is a shape?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Circle"
+            },
+            {
+              "id": "B",
+              "text": "Happy"
+            },
+            {
+              "id": "C",
+              "text": "Run"
+            },
+            {
+              "id": "D",
+              "text": "Blue"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Circle"
+        },
+        {
+          "id": "04-05",
+          "number": 5,
+          "type": "PG",
+          "question": "A shape with three sides is a …",
+          "options": [
+            {
+              "id": "A",
+              "text": "circle"
+            },
+            {
+              "id": "B",
+              "text": "square"
+            },
+            {
+              "id": "C",
+              "text": "triangle"
+            },
+            {
+              "id": "D",
+              "text": "rectangle"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "triangle"
+        },
+        {
+          "id": "04-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Which word means 'gunting'?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Paper"
+            },
+            {
+              "id": "B",
+              "text": "Scissors"
+            },
+            {
+              "id": "C",
+              "text": "Book"
+            },
+            {
+              "id": "D",
+              "text": "Pencil"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Scissors"
+        },
+        {
+          "id": "04-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Which word means 'kertas'?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Scissors"
+            },
+            {
+              "id": "B",
+              "text": "Paper"
+            },
+            {
+              "id": "C",
+              "text": "Shape"
+            },
+            {
+              "id": "D",
+              "text": "Hello"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Paper"
+        },
+        {
+          "id": "04-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Choose the correct word: 'I have two …'",
+          "options": [
+            {
+              "id": "A",
+              "text": "eye"
+            },
+            {
+              "id": "B",
+              "text": "eyes"
+            },
+            {
+              "id": "C",
+              "text": "eyess"
+            },
+            {
+              "id": "D",
+              "text": "ey"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "eyes"
+        },
+        {
+          "id": "04-09",
+          "number": 9,
+          "type": "BS",
+          "question": "'Goodbye' can be used when leaving someone.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "True"
+        },
+        {
+          "id": "04-10",
+          "number": 10,
+          "type": "BS",
+          "question": "'Circle' means segitiga.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "False"
+        },
+        {
+          "id": "04-11",
+          "number": 11,
+          "type": "ISIAN",
+          "question": "Complete: My name ___ Rina.",
+          "options": [],
+          "correct_answer": "is",
+          "correct_answer_text": "is"
+        },
+        {
+          "id": "04-12",
+          "number": 12,
+          "type": "ISIAN",
+          "question": "Translate 'book' into Indonesian.",
+          "options": [],
+          "correct_answer": "buku",
+          "correct_answer_text": "buku"
+        },
+        {
+          "id": "04-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Name this shape with four equal sides: …",
+          "options": [],
+          "correct_answer": "square",
+          "correct_answer_text": "square"
+        },
+        {
+          "id": "04-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Complete: Hello, my ___ is Budi.",
+          "options": [],
+          "correct_answer": "name",
+          "correct_answer_text": "name"
+        },
+        {
+          "id": "04-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "What do you say when you meet your teacher in the morning?",
+          "options": [],
+          "correct_answer": "good morning",
+          "correct_answer_text": "good morning"
+        }
+      ]
+    },
+    {
+      "id": "subject-05",
+      "name": "Bahasa Arab",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "05-01",
+          "number": 1,
+          "type": "PG",
+          "question": "السلام عليكم dibaca …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Marhaban"
+            },
+            {
+              "id": "B",
+              "text": "Assalamu'alaikum"
+            },
+            {
+              "id": "C",
+              "text": "Syukran"
+            },
+            {
+              "id": "D",
+              "text": "Ma'assalamah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Assalamu'alaikum"
+        },
+        {
+          "id": "05-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Jawaban yang tepat untuk السلام عليكم adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "وعليكم السلام"
+            },
+            {
+              "id": "B",
+              "text": "شكرا"
+            },
+            {
+              "id": "C",
+              "text": "مرحبا"
+            },
+            {
+              "id": "D",
+              "text": "نعم"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "وعليكم السلام"
+        },
+        {
+          "id": "05-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Nama dalam bahasa Arab adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "اسم"
+            },
+            {
+              "id": "B",
+              "text": "كتاب"
+            },
+            {
+              "id": "C",
+              "text": "بيت"
+            },
+            {
+              "id": "D",
+              "text": "قلم"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "اسم"
+        },
+        {
+          "id": "05-04",
+          "number": 4,
+          "type": "PG",
+          "question": "'Terima kasih' dalam bahasa Arab adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "شكرا"
+            },
+            {
+              "id": "B",
+              "text": "مرحبا"
+            },
+            {
+              "id": "C",
+              "text": "نعم"
+            },
+            {
+              "id": "D",
+              "text": "لا"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "شكرا"
+        },
+        {
+          "id": "05-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Huruf hijaiyah berikut yang benar adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "ا"
+            },
+            {
+              "id": "B",
+              "text": "A"
+            },
+            {
+              "id": "C",
+              "text": "1"
+            },
+            {
+              "id": "D",
+              "text": "@"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "ا"
+        },
+        {
+          "id": "05-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Huruf ا disebut …",
+          "options": [
+            {
+              "id": "A",
+              "text": "ba"
+            },
+            {
+              "id": "B",
+              "text": "ta"
+            },
+            {
+              "id": "C",
+              "text": "alif"
+            },
+            {
+              "id": "D",
+              "text": "jim"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "alif"
+        },
+        {
+          "id": "05-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Huruf ب disebut …",
+          "options": [
+            {
+              "id": "A",
+              "text": "alif"
+            },
+            {
+              "id": "B",
+              "text": "ba"
+            },
+            {
+              "id": "C",
+              "text": "ta"
+            },
+            {
+              "id": "D",
+              "text": "tsa"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "ba"
+        },
+        {
+          "id": "05-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Huruf ت disebut …",
+          "options": [
+            {
+              "id": "A",
+              "text": "ta"
+            },
+            {
+              "id": "B",
+              "text": "ba"
+            },
+            {
+              "id": "C",
+              "text": "jim"
+            },
+            {
+              "id": "D",
+              "text": "dal"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "ta"
+        },
+        {
+          "id": "05-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Kata كتاب berarti …",
+          "options": [
+            {
+              "id": "A",
+              "text": "rumah"
+            },
+            {
+              "id": "B",
+              "text": "buku"
+            },
+            {
+              "id": "C",
+              "text": "pena"
+            },
+            {
+              "id": "D",
+              "text": "nama"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "buku"
+        },
+        {
+          "id": "05-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Kata قلم berarti …",
+          "options": [
+            {
+              "id": "A",
+              "text": "buku"
+            },
+            {
+              "id": "B",
+              "text": "pena"
+            },
+            {
+              "id": "C",
+              "text": "rumah"
+            },
+            {
+              "id": "D",
+              "text": "sekolah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "pena"
+        },
+        {
+          "id": "05-11",
+          "number": 11,
+          "type": "BS",
+          "question": "الحمد لله termasuk ungkapan yang baik.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "05-12",
+          "number": 12,
+          "type": "BS",
+          "question": "شكرا berarti 'selamat pagi'.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "05-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Tuliskan huruf Arab untuk 'alif'.",
+          "options": [],
+          "correct_answer": "ا",
+          "correct_answer_text": "ا"
+        },
+        {
+          "id": "05-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Apa arti كلمة اسم?",
+          "options": [],
+          "correct_answer": "nama",
+          "correct_answer_text": "nama"
+        },
+        {
+          "id": "05-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Tuliskan bacaan شكرا.",
+          "options": [],
+          "correct_answer": "syukran",
+          "correct_answer_text": "syukran"
+        }
+      ]
+    },
+    {
+      "id": "subject-06",
+      "name": "Pendidikan Agama Islam",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "06-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Rukun Islam yang pertama adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "salat"
+            },
+            {
+              "id": "B",
+              "text": "zakat"
+            },
+            {
+              "id": "C",
+              "text": "syahadat"
+            },
+            {
+              "id": "D",
+              "text": "puasa"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "syahadat"
+        },
+        {
+          "id": "06-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Salat wajib dalam sehari semalam berjumlah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "3"
+            },
+            {
+              "id": "B",
+              "text": "4"
+            },
+            {
+              "id": "C",
+              "text": "5"
+            },
+            {
+              "id": "D",
+              "text": "6"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "5"
+        },
+        {
+          "id": "06-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Puasa Ramadan dilakukan pada bulan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Muharram"
+            },
+            {
+              "id": "B",
+              "text": "Ramadan"
+            },
+            {
+              "id": "C",
+              "text": "Syawal"
+            },
+            {
+              "id": "D",
+              "text": "Rajab"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Ramadan"
+        },
+        {
+          "id": "06-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Zakat termasuk …",
+          "options": [
+            {
+              "id": "A",
+              "text": "rukun Islam"
+            },
+            {
+              "id": "B",
+              "text": "rukun tidur"
+            },
+            {
+              "id": "C",
+              "text": "nama malaikat"
+            },
+            {
+              "id": "D",
+              "text": "nama nabi"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "rukun Islam"
+        },
+        {
+          "id": "06-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Ibadah haji dilaksanakan di …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Makkah"
+            },
+            {
+              "id": "B",
+              "text": "Jakarta"
+            },
+            {
+              "id": "C",
+              "text": "Madinah saja"
+            },
+            {
+              "id": "D",
+              "text": "Mesir"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Makkah"
+        },
+        {
+          "id": "06-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Kalimat syahadat berkaitan dengan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "keesaan Allah dan kerasulan Muhammad"
+            },
+            {
+              "id": "B",
+              "text": "makan dan minum"
+            },
+            {
+              "id": "C",
+              "text": "bermain"
+            },
+            {
+              "id": "D",
+              "text": "tidur"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "keesaan Allah dan kerasulan Muhammad"
+        },
+        {
+          "id": "06-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Nabi pertama yang diciptakan Allah Swt. adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nabi Nuh a.s."
+            },
+            {
+              "id": "B",
+              "text": "Nabi Adam a.s."
+            },
+            {
+              "id": "C",
+              "text": "Nabi Musa a.s."
+            },
+            {
+              "id": "D",
+              "text": "Nabi Isa a.s."
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Nabi Adam a.s."
+        },
+        {
+          "id": "06-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Pasangan Nabi Adam a.s. adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Siti Hawa"
+            },
+            {
+              "id": "B",
+              "text": "Siti Khadijah"
+            },
+            {
+              "id": "C",
+              "text": "Siti Aisyah"
+            },
+            {
+              "id": "D",
+              "text": "Maryam"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Siti Hawa"
+        },
+        {
+          "id": "06-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Makhluk yang menolak perintah Allah Swt. untuk bersujud kepada Adam adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Malaikat Jibril"
+            },
+            {
+              "id": "B",
+              "text": "Iblis"
+            },
+            {
+              "id": "C",
+              "text": "Nabi Nuh"
+            },
+            {
+              "id": "D",
+              "text": "Abu Lahab"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Iblis"
+        },
+        {
+          "id": "06-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Nabi Muhammad saw. lahir pada tahun yang dikenal sebagai …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tahun Gajah"
+            },
+            {
+              "id": "B",
+              "text": "Tahun Hijrah"
+            },
+            {
+              "id": "C",
+              "text": "Tahun Badar"
+            },
+            {
+              "id": "D",
+              "text": "Tahun Haji"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Tahun Gajah"
+        },
+        {
+          "id": "06-11",
+          "number": 11,
+          "type": "BS",
+          "question": "Nabi Muhammad saw. adalah nabi dan rasul terakhir.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "06-12",
+          "number": 12,
+          "type": "BS",
+          "question": "Iblis menaati perintah Allah untuk bersujud kepada Nabi Adam a.s.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "06-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Sebutkan salah satu Rukun Islam.",
+          "options": [],
+          "correct_answer": "salat",
+          "correct_answer_text": "salat"
+        },
+        {
+          "id": "06-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Siapa ibu Nabi Muhammad saw.?",
+          "options": [],
+          "correct_answer": "Aminah",
+          "correct_answer_text": "Aminah"
+        },
+        {
+          "id": "06-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Siapa kakek Nabi Muhammad saw.?",
+          "options": [],
+          "correct_answer": "Abdul Muthalib",
+          "correct_answer_text": "Abdul Muthalib"
+        }
+      ]
+    },
+    {
+      "id": "subject-07",
+      "name": "Informatika",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "07-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Berpikir komputasional membantu kita …",
+          "options": [
+            {
+              "id": "A",
+              "text": "menyelesaikan masalah secara teratur"
+            },
+            {
+              "id": "B",
+              "text": "bermain tanpa aturan"
+            },
+            {
+              "id": "C",
+              "text": "menghafal semua hal"
+            },
+            {
+              "id": "D",
+              "text": "menghindari semua masalah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "menyelesaikan masalah secara teratur"
+        },
+        {
+          "id": "07-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Urutan langkah untuk menyelesaikan masalah disebut …",
+          "options": [
+            {
+              "id": "A",
+              "text": "algoritma"
+            },
+            {
+              "id": "B",
+              "text": "gambar"
+            },
+            {
+              "id": "C",
+              "text": "warna"
+            },
+            {
+              "id": "D",
+              "text": "musik"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "algoritma"
+        },
+        {
+          "id": "07-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Saat membuat jus, langkah pertama yang tepat adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "minum jus"
+            },
+            {
+              "id": "B",
+              "text": "menyiapkan bahan dan alat"
+            },
+            {
+              "id": "C",
+              "text": "membuang buah"
+            },
+            {
+              "id": "D",
+              "text": "menutup mata"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "menyiapkan bahan dan alat"
+        },
+        {
+          "id": "07-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Pola 2, 4, 6, 8, … dilanjutkan dengan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "9"
+            },
+            {
+              "id": "B",
+              "text": "10"
+            },
+            {
+              "id": "C",
+              "text": "11"
+            },
+            {
+              "id": "D",
+              "text": "12"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "10"
+        },
+        {
+          "id": "07-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Pola 1, 3, 5, 7, … dilanjutkan dengan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "8"
+            },
+            {
+              "id": "B",
+              "text": "9"
+            },
+            {
+              "id": "C",
+              "text": "10"
+            },
+            {
+              "id": "D",
+              "text": "11"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "9"
+        },
+        {
+          "id": "07-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Jika pola gambar bertambah satu bentuk setiap langkah, kita perlu mencari …",
+          "options": [
+            {
+              "id": "A",
+              "text": "aturan polanya"
+            },
+            {
+              "id": "B",
+              "text": "nama teman"
+            },
+            {
+              "id": "C",
+              "text": "warna meja"
+            },
+            {
+              "id": "D",
+              "text": "ukuran kelas"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "aturan polanya"
+        },
+        {
+          "id": "07-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Mengelompokkan benda berdasarkan warna merupakan kegiatan …",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengklasifikasikan"
+            },
+            {
+              "id": "B",
+              "text": "menghapus"
+            },
+            {
+              "id": "C",
+              "text": "menggambar"
+            },
+            {
+              "id": "D",
+              "text": "mencetak"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "mengklasifikasikan"
+        },
+        {
+          "id": "07-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Telepon dapat digunakan untuk …",
+          "options": [
+            {
+              "id": "A",
+              "text": "berkomunikasi"
+            },
+            {
+              "id": "B",
+              "text": "memasak nasi"
+            },
+            {
+              "id": "C",
+              "text": "mencuci baju"
+            },
+            {
+              "id": "D",
+              "text": "menyapu"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "berkomunikasi"
+        },
+        {
+          "id": "07-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Ketika mendapat pesan yang belum jelas, sebaiknya …",
+          "options": [
+            {
+              "id": "A",
+              "text": "langsung menyebarkan"
+            },
+            {
+              "id": "B",
+              "text": "membaca dan memahami dahulu"
+            },
+            {
+              "id": "C",
+              "text": "menghapus semua data"
+            },
+            {
+              "id": "D",
+              "text": "marah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "membaca dan memahami dahulu"
+        },
+        {
+          "id": "07-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Jika lantai basah dan licin, tindakan yang tepat adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "berlari"
+            },
+            {
+              "id": "B",
+              "text": "berjalan hati-hati dan meminta bantuan untuk membersihkan"
+            },
+            {
+              "id": "C",
+              "text": "mendorong teman"
+            },
+            {
+              "id": "D",
+              "text": "mengabaikan"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "berjalan hati-hati dan meminta bantuan untuk membersihkan"
+        },
+        {
+          "id": "07-11",
+          "number": 11,
+          "type": "BS",
+          "question": "Algoritma adalah urutan langkah untuk menyelesaikan suatu masalah.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "07-12",
+          "number": 12,
+          "type": "BS",
+          "question": "Kita sebaiknya menyebarkan semua informasi yang kita terima tanpa memeriksa.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Salah"
+        },
+        {
+          "id": "07-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Sebutkan alat komunikasi yang dapat digunakan untuk menelepon.",
+          "options": [],
+          "correct_answer": "telepon",
+          "correct_answer_text": "telepon"
+        },
+        {
+          "id": "07-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Apa nama urutan langkah yang teratur untuk menyelesaikan masalah?",
+          "options": [],
+          "correct_answer": "algoritma",
+          "correct_answer_text": "algoritma"
+        },
+        {
+          "id": "07-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Pola 5, 10, 15, … angka berikutnya adalah …",
+          "options": [],
+          "correct_answer": "20",
+          "correct_answer_text": "20"
+        }
+      ]
+    },
+    {
+      "id": "subject-08",
+      "name": "Pendidikan Pancasila",
+      "time_minutes": 20,
+      "question_count": 15,
+      "questions": [
+        {
+          "id": "08-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Lagu kebangsaan Indonesia adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Garuda Pancasila"
+            },
+            {
+              "id": "B",
+              "text": "Indonesia Raya"
+            },
+            {
+              "id": "C",
+              "text": "Hari Merdeka"
+            },
+            {
+              "id": "D",
+              "text": "Bagimu Negeri"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Indonesia Raya"
+        },
+        {
+          "id": "08-02",
+          "number": 2,
+          "type": "PG",
+          "question": "Lambang negara Indonesia adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Garuda Pancasila"
+            },
+            {
+              "id": "B",
+              "text": "Burung Merpati"
+            },
+            {
+              "id": "C",
+              "text": "Elang Jawa"
+            },
+            {
+              "id": "D",
+              "text": "Komodo"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Garuda Pancasila"
+        },
+        {
+          "id": "08-03",
+          "number": 3,
+          "type": "PG",
+          "question": "Warna bendera Indonesia adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Merah dan putih"
+            },
+            {
+              "id": "B",
+              "text": "Biru dan putih"
+            },
+            {
+              "id": "C",
+              "text": "Hijau dan kuning"
+            },
+            {
+              "id": "D",
+              "text": "Merah dan biru"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Merah dan putih"
+        },
+        {
+          "id": "08-04",
+          "number": 4,
+          "type": "PG",
+          "question": "Bunyi sila ke-2 Pancasila adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ketuhanan Yang Maha Esa"
+            },
+            {
+              "id": "B",
+              "text": "Kemanusiaan yang Adil dan Beradab"
+            },
+            {
+              "id": "C",
+              "text": "Persatuan Indonesia"
+            },
+            {
+              "id": "D",
+              "text": "Keadilan Sosial"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "id": "08-05",
+          "number": 5,
+          "type": "PG",
+          "question": "Jumlah sila dalam Pancasila adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "3"
+            },
+            {
+              "id": "B",
+              "text": "4"
+            },
+            {
+              "id": "C",
+              "text": "5"
+            },
+            {
+              "id": "D",
+              "text": "6"
+            }
+          ],
+          "correct_answer": "C",
+          "correct_answer_text": "5"
+        },
+        {
+          "id": "08-06",
+          "number": 6,
+          "type": "PG",
+          "question": "Sikap yang sesuai dengan sila Persatuan Indonesia adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "bertengkar"
+            },
+            {
+              "id": "B",
+              "text": "menjaga kerukunan"
+            },
+            {
+              "id": "C",
+              "text": "mengejek teman"
+            },
+            {
+              "id": "D",
+              "text": "memilih teman berdasarkan suku"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "menjaga kerukunan"
+        },
+        {
+          "id": "08-07",
+          "number": 7,
+          "type": "PG",
+          "question": "Saat upacara bendera, sikap kita sebaiknya …",
+          "options": [
+            {
+              "id": "A",
+              "text": "bercanda"
+            },
+            {
+              "id": "B",
+              "text": "tertib dan menghormati"
+            },
+            {
+              "id": "C",
+              "text": "berlari-lari"
+            },
+            {
+              "id": "D",
+              "text": "tidur"
+            }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "tertib dan menghormati"
+        },
+        {
+          "id": "08-08",
+          "number": 8,
+          "type": "PG",
+          "question": "Hari Kemerdekaan Indonesia diperingati setiap …",
+          "options": [
+            {
+              "id": "A",
+              "text": "17 Agustus"
+            },
+            {
+              "id": "B",
+              "text": "10 November"
+            },
+            {
+              "id": "C",
+              "text": "28 Oktober"
+            },
+            {
+              "id": "D",
+              "text": "1 Juni"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "17 Agustus"
+        },
+        {
+          "id": "08-09",
+          "number": 9,
+          "type": "PG",
+          "question": "Kepala banteng merupakan simbol sila ke- …",
+          "options": [
+            {
+              "id": "A",
+              "text": "1"
+            },
+            {
+              "id": "B",
+              "text": "2"
+            },
+            {
+              "id": "C",
+              "text": "3"
+            },
+            {
+              "id": "D",
+              "text": "4"
+            }
+          ],
+          "correct_answer": "D",
+          "correct_answer_text": "4"
+        },
+        {
+          "id": "08-10",
+          "number": 10,
+          "type": "PG",
+          "question": "Contoh gotong royong di sekolah adalah …",
+          "options": [
+            {
+              "id": "A",
+              "text": "membersihkan kelas bersama"
+            },
+            {
+              "id": "B",
+              "text": "membuang sampah sembarangan"
+            },
+            {
+              "id": "C",
+              "text": "mengganggu teman"
+            },
+            {
+              "id": "D",
+              "text": "menolak membantu"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "membersihkan kelas bersama"
+        },
+        {
+          "id": "08-11",
+          "number": 11,
+          "type": "BS",
+          "question": "Bendera Merah Putih adalah bendera Indonesia.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "08-12",
+          "number": 12,
+          "type": "BS",
+          "question": "Garuda Pancasila memiliki lima simbol pada perisainya.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Benar"
+            },
+            {
+              "id": "B",
+              "text": "Salah"
+            }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "08-13",
+          "number": 13,
+          "type": "ISIAN",
+          "question": "Sebutkan warna bendera Indonesia.",
+          "options": [],
+          "correct_answer": "merah putih",
+          "correct_answer_text": "merah putih"
+        },
+        {
+          "id": "08-14",
+          "number": 14,
+          "type": "ISIAN",
+          "question": "Siapa presiden pertama Indonesia?",
+          "options": [],
+          "correct_answer": "Soekarno",
+          "correct_answer_text": "Soekarno"
+        },
+        {
+          "id": "08-15",
+          "number": 15,
+          "type": "ISIAN",
+          "question": "Sebutkan satu contoh sikap menjaga persatuan.",
+          "options": [],
+          "correct_answer": "rukun",
+          "correct_answer_text": "rukun"
+        }
+      ]
+    }
+  ]
+}

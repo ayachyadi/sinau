@@ -1,0 +1,47 @@
+{
+  "_readme": "Isi satu atau beberapa 'subjects'. Pilih Kelas tujuan di halaman Admin sebelum mengunggah file ini — kelas TIDAK dibaca dari dalam file ini. Hapus baris _readme ini sebelum mengunggah (opsional, akan diabaikan sistem jika dibiarkan).",
+  "subjects": [
+    {
+      "id": "subject-01",
+      "name": "Nama Mata Pelajaran",
+      "time_minutes": 20,
+      "questions": [
+        {
+          "id": "01-01",
+          "number": 1,
+          "type": "PG",
+          "question": "Contoh soal pilihan ganda …",
+          "options": [
+            { "id": "A", "text": "Pilihan A" },
+            { "id": "B", "text": "Pilihan B" },
+            { "id": "C", "text": "Pilihan C" },
+            { "id": "D", "text": "Pilihan D" }
+          ],
+          "correct_answer": "B",
+          "correct_answer_text": "Pilihan B"
+        },
+        {
+          "id": "01-02",
+          "number": 2,
+          "type": "BS",
+          "question": "Contoh soal benar/salah …",
+          "options": [
+            { "id": "A", "text": "Benar" },
+            { "id": "B", "text": "Salah" }
+          ],
+          "correct_answer": "A",
+          "correct_answer_text": "Benar"
+        },
+        {
+          "id": "01-03",
+          "number": 3,
+          "type": "ISIAN",
+          "question": "Contoh soal isian singkat …",
+          "options": [],
+          "correct_answer": "jawaban",
+          "correct_answer_text": "jawaban"
+        }
+      ]
+    }
+  ]
+}
