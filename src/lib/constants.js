@@ -20,7 +20,7 @@ export const QUESTION_TYPE_LABELS = {
 };
 
 // Number of questions drawn per practice session (per subject).
-export const QUESTIONS_PER_SESSION = 20;
+export const QUESTIONS_PER_SESSION = 15;
 
 // Account allowed to add/update the question bank from the Admin page.
 export const ADMIN_UID = process.env.NEXT_PUBLIC_ADMIN_UID || "";

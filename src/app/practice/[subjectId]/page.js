@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/hooks/useAuth";
 import { fetchSubject, generateQuizSet } from "@/lib/questionBank";
+import { QUESTIONS_PER_SESSION } from "@/lib/constants";
 import { computeResults } from "@/lib/scoring";
 import { saveAttempt } from "@/lib/userProfile";
 import LoadingScreen from "@/components/LoadingScreen";
@@ -92,7 +93,7 @@ export default function PracticePage() {
   }
 
   if (stage === STAGES.INTRO) {
-    const sessionSize = Math.min(20, subject.questions?.length || 0);
+    const sessionSize = Math.min(QUESTIONS_PER_SESSION, subject.questions?.length || 0);
     return (
       <main className="flex min-h-dvh flex-col gap-6 px-6 py-6">
         <BackButton href="/dashboard" />
