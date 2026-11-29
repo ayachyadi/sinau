@@ -4,8 +4,8 @@
   "description": "Aplikasi latihan soal untuk anak, mendukung Pilihan Ganda, Benar/Salah, dan Isian.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6faf7",
-  "theme_color": "#26a862",
+  "background_color": "#F4F0EA",
+  "theme_color": "#F75B2B",
   "orientation": "portrait",
   "icons": [
     {

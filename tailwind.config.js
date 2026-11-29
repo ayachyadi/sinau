@@ -7,21 +7,26 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // Brand palette from the Sinau guideline (Sunset Spark orange as primary).
         brand: {
-          50: "#eefbf3",
-          100: "#d6f5e0",
-          200: "#aeeac2",
-          300: "#7ad99f",
-          400: "#48c17b",
-          500: "#26a862",
-          600: "#1a874e",
-          700: "#176b40",
-          800: "#155536",
-          900: "#12462e",
+          50: "#fff4ef",
+          100: "#ffe3d6",
+          200: "#ffc7ad",
+          300: "#ffa57d",
+          400: "#fa8152",
+          500: "#f75b2b", // Sunset Spark — primary
+          600: "#db4419",
+          700: "#b23413",
+          800: "#8a2810",
+          900: "#5f1b0b",
         },
+        spark: "#F4C430", // Chalk Yellow — accent, used for score/progress
+        paper: "#F4F0EA", // Paper off-white — app background
+        ink: "#1A1918", // Sumie Ink — body text
+        ultramarine: "#2558D4", // Ultramarine Blue — reserved accent (e.g. Google button)
       },
       fontFamily: {
-        sans: ["Poppins", "system-ui", "sans-serif"],
+        sans: ["'Space Grotesk Variable'", "system-ui", "sans-serif"],
       },
       borderRadius: {
         xl2: "1.25rem",
@@ -30,3 +35,4 @@ module.exports = {
   },
   plugins: [],
 };
+

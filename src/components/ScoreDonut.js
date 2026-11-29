@@ -26,16 +26,16 @@ export default function ScoreDonut({ score, label }) {
               stroke="none"
               isAnimationActive={false}
             >
-              <Cell fill="#26a862" />
-              <Cell fill="#e7f5ec" />
+              <Cell fill="#F4C430" />
+              <Cell fill="#E8E3D9" />
             </Pie>
           </PieChart>
         </ResponsiveContainer>
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-2xl font-extrabold text-brand-700">{hasScore ? value : "-"}</span>
+          <span className="text-2xl font-extrabold text-ink">{hasScore ? value : "-"}</span>
         </div>
       </div>
-      <span className="text-xs text-brand-500">{label}</span>
+      <span className="text-xs text-neutral-600">{label}</span>
     </div>
   );
 }

@@ -2,7 +2,7 @@ export default function SearchInput({ value, onChange, placeholder = "Cari..." }
   return (
     <div className="relative">
       <svg
-        className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-brand-300"
+        className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-neutral-300"
         width="16"
         height="16"
         viewBox="0 0 24 24"

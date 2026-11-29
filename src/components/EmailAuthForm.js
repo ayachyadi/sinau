@@ -57,14 +57,14 @@ export default function EmailAuthForm({ signInWithEmail, registerWithEmail, refr
       <div className="mb-4 flex rounded-xl bg-brand-50 p-1 text-sm font-semibold">
         <button
           type="button"
-          className={`flex-1 rounded-lg py-2 transition ${mode === "login" ? "bg-white text-brand-700 shadow-sm" : "text-brand-400"}`}
+          className={`flex-1 rounded-lg py-2 transition ${mode === "login" ? "bg-white text-brand-700 shadow-sm" : "text-neutral-400"}`}
           onClick={() => setMode("login")}
         >
           Masuk
         </button>
         <button
           type="button"
-          className={`flex-1 rounded-lg py-2 transition ${mode === "register" ? "bg-white text-brand-700 shadow-sm" : "text-brand-400"}`}
+          className={`flex-1 rounded-lg py-2 transition ${mode === "register" ? "bg-white text-brand-700 shadow-sm" : "text-neutral-400"}`}
           onClick={() => setMode("register")}
         >
           Daftar
@@ -73,7 +73,7 @@ export default function EmailAuthForm({ signInWithEmail, registerWithEmail, refr
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-3 text-left">
         <div>
-          <label className="mb-1 block text-sm font-medium text-brand-800">Email</label>
+          <label className="mb-1 block text-sm font-medium text-neutral-800">Email</label>
           <input
             type="email"
             className="input-field"
@@ -85,7 +85,7 @@ export default function EmailAuthForm({ signInWithEmail, registerWithEmail, refr
         </div>
 
         <div>
-          <label className="mb-1 block text-sm font-medium text-brand-800">Kata sandi</label>
+          <label className="mb-1 block text-sm font-medium text-neutral-800">Kata sandi</label>
           <input
             type="password"
             className="input-field"
@@ -100,7 +100,7 @@ export default function EmailAuthForm({ signInWithEmail, registerWithEmail, refr
         {mode === "register" && (
           <>
             <div>
-              <label className="mb-1 block text-sm font-medium text-brand-800">Nama anak</label>
+              <label className="mb-1 block text-sm font-medium text-neutral-800">Nama anak</label>
               <input
                 className="input-field"
                 value={childName}
@@ -110,7 +110,7 @@ export default function EmailAuthForm({ signInWithEmail, registerWithEmail, refr
             </div>
 
             <div>
-              <label className="mb-1 block text-sm font-medium text-brand-800">Kelas</label>
+              <label className="mb-1 block text-sm font-medium text-neutral-800">Kelas</label>
               <select className="input-field" value={grade} onChange={(e) => setGrade(e.target.value)}>
                 {GRADE_OPTIONS.map((g) => (
                   <option key={g.value} value={g.value}>

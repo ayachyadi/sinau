@@ -1,3 +1,4 @@
+import "@fontsource-variable/space-grotesk";
 import "./globals.css";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 
@@ -16,7 +17,7 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#26a862",
+  themeColor: "#F75B2B",
 };
 
 export default function RootLayout({ children }) {

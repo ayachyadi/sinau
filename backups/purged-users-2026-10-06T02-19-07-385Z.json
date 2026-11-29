@@ -1,0 +1,16 @@
+{
+  "purgedAt": "2026-10-06T02:19:07.386Z",
+  "users": [
+    {
+      "uid": "jo2jJsx745W829hK2cmUb0Oj5en1",
+      "email": "ulfah.warsih@gmail.com",
+      "displayName": null,
+      "createdAt": "Sun, 20 Sep 2026 12:45:50 GMT",
+      "lastSignIn": "Wed, 23 Sep 2026 13:32:58 GMT",
+      "providers": [
+        "password"
+      ],
+      "customClaims": null
+    }
+  ]
+}

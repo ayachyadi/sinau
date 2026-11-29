@@ -2,7 +2,7 @@ import { formatDuration } from "@/lib/scoring";
 import ScoreDonut from "@/components/ScoreDonut";
 import ScoreTrendChart from "@/components/ScoreTrendChart";
 
-export default function DashboardStats({ attempts }) {
+export default function DashboardStats({ attempts, unit = "latihan" }) {
   const hasAttempts = attempts.length > 0;
   const averageScore = hasAttempts
     ? Math.round(attempts.reduce((sum, a) => sum + (a.score || 0), 0) / attempts.length)
@@ -19,14 +19,14 @@ export default function DashboardStats({ attempts }) {
         <ScoreDonut score={averageScore} label="Rata-rata nilai" />
         <ScoreDonut score={lastScore} label="Nilai terakhir" />
         <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
-          <span className="text-lg font-extrabold text-brand-700">
+          <span className="text-lg font-extrabold text-neutral-800">
             {formatDuration(totalTimeSeconds)}
           </span>
-          <span className="text-xs text-brand-500">Total waktu</span>
+          <span className="text-xs text-neutral-500">Total waktu</span>
         </div>
       </div>
 
-      <ScoreTrendChart attempts={chronological} />
+      <ScoreTrendChart attempts={chronological} unit={unit} />
     </div>
   );
 }

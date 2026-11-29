@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/hooks/useAuth";
-import { ADMIN_UID, GRADE_OPTIONS } from "@/lib/constants";
+import { GRADE_OPTIONS } from "@/lib/constants";
 import { createSubject, deleteSubject, fetchSubjects } from "@/lib/questionBank";
 import LoadingScreen from "@/components/LoadingScreen";
 import BackButton from "@/components/BackButton";
@@ -14,7 +14,7 @@ import SearchInput from "@/components/SearchInput";
 
 export default function AdminClient() {
   const router = useRouter();
-  const { user, loading } = useAuth();
+  const { user, loading, canManageBank } = useAuth();
   const [grade, setGrade] = useState(GRADE_OPTIONS[0].value);
   const [subjects, setSubjects] = useState([]);
   const [subjectsLoading, setSubjectsLoading] = useState(true);
@@ -23,10 +23,10 @@ export default function AdminClient() {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    if (!loading && (!user || user.uid !== ADMIN_UID)) {
+    if (!loading && (!user || !canManageBank)) {
       router.replace("/dashboard");
     }
-  }, [loading, user, router]);
+  }, [loading, user, canManageBank, router]);
 
   async function loadSubjects() {
     setSubjectsLoading(true);
@@ -35,10 +35,10 @@ export default function AdminClient() {
   }
 
   useEffect(() => {
-    if (user?.uid === ADMIN_UID) loadSubjects();
+    if (user && canManageBank) loadSubjects();
     setSearch("");
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [user, grade]);
+  }, [user, canManageBank, grade]);
 
   async function handleCreate({ name, time_minutes }) {
     await createSubject(grade, { name, time_minutes });
@@ -52,7 +52,7 @@ export default function AdminClient() {
     await loadSubjects();
   }
 
-  if (loading || !user || user.uid !== ADMIN_UID) return <LoadingScreen />;
+  if (loading || !user || !canManageBank) return <LoadingScreen />;
 
   const filteredSubjects = subjects.filter((s) =>
     s.name.toLowerCase().includes(search.trim().toLowerCase())
@@ -64,7 +64,7 @@ export default function AdminClient() {
         <BackButton href="/dashboard" />
         <div>
           <h1 className="text-xl font-bold text-brand-800">Kelola Bank Soal</h1>
-          <p className="text-xs text-brand-500">Tambah, ubah, atau hapus soal per kelas dan mata pelajaran.</p>
+          <p className="text-xs text-neutral-500">Tambah, ubah, atau hapus soal per kelas dan mata pelajaran.</p>
         </div>
       </header>
 
@@ -74,7 +74,7 @@ export default function AdminClient() {
             key={g.value}
             onClick={() => setGrade(g.value)}
             className={`shrink-0 rounded-lg px-3 py-2 text-sm font-semibold transition ${
-              grade === g.value ? "bg-white text-brand-700 shadow-sm" : "text-brand-400"
+              grade === g.value ? "bg-white text-brand-700 shadow-sm" : "text-neutral-400"
             }`}
           >
             {g.label}
@@ -84,22 +84,22 @@ export default function AdminClient() {
 
       <section className="flex flex-col gap-2">
         {subjectsLoading ? (
-          <p className="text-sm text-brand-500">Memuat...</p>
+          <p className="text-sm text-neutral-500">Memuat...</p>
         ) : (
           <>
             {subjects.length === 0 ? (
-              <p className="card text-sm text-brand-500">Belum ada mata pelajaran untuk kelas ini.</p>
+              <p className="card text-sm text-neutral-500">Belum ada mata pelajaran untuk kelas ini.</p>
             ) : (
               <>
                 <SearchInput value={search} onChange={setSearch} placeholder="Cari mata pelajaran..." />
                 {filteredSubjects.length === 0 && (
-                  <p className="card text-sm text-brand-500">Tidak ada mata pelajaran yang cocok.</p>
+                  <p className="card text-sm text-neutral-500">Tidak ada mata pelajaran yang cocok.</p>
                 )}
                 {filteredSubjects.map((s) => (
                   <div key={s.id} className="card flex items-center justify-between gap-3">
                     <Link href={`/admin/${grade}/${s.id}`} className="min-w-0 flex-1">
-                      <p className="truncate font-semibold text-brand-800">{s.name}</p>
-                      <p className="text-xs text-brand-500">
+                      <p className="truncate font-semibold text-neutral-800">{s.name}</p>
+                      <p className="text-xs text-neutral-500">
                         {s.question_count || s.questions?.length || 0} soal · {s.time_minutes || 20} menit
                       </p>
                     </Link>
@@ -129,7 +129,7 @@ export default function AdminClient() {
 
       <section className="flex flex-col gap-2">
         <button
-          className="text-left text-xs font-semibold text-brand-400 underline"
+          className="text-left text-xs font-semibold text-neutral-400 underline"
           onClick={() => setShowImport((v) => !v)}
         >
           {showImport ? "Sembunyikan impor massal (JSON)" : "Impor massal lewat file JSON"}

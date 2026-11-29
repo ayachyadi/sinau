@@ -36,7 +36,7 @@ export default function HomeClient() {
       <main className="flex min-h-dvh flex-col justify-center gap-6 px-6 py-10">
         <div className="text-center">
           <h1 className="text-2xl font-bold text-brand-800">Lengkapi Profil</h1>
-          <p className="mt-1 text-sm text-brand-500">Satu langkah lagi sebelum mulai belajar.</p>
+          <p className="mt-1 text-sm text-neutral-500">Satu langkah lagi sebelum mulai belajar.</p>
         </div>
         <OnboardingForm
           user={user}
@@ -52,11 +52,9 @@ export default function HomeClient() {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center gap-6 px-6 py-10 text-center">
       <div>
-        <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-3xl bg-brand-500 text-3xl font-extrabold text-white shadow-lg">
-          S
-        </div>
-        <h1 className="text-3xl font-extrabold text-brand-800">Sinau</h1>
-        <p className="mt-2 text-sm text-brand-500">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/logo/stacked.svg" alt="Sinau" className="mx-auto h-28 w-auto" />
+        <p className="mt-3 text-sm text-neutral-500">
           Latihan soal harian yang seru untuk anak — Pilihan Ganda, Benar/Salah, dan Isian.
         </p>
       </div>
@@ -67,7 +65,7 @@ export default function HomeClient() {
         refreshProfile={refreshProfile}
       />
 
-      <div className="flex w-full items-center gap-3 text-xs text-brand-300">
+      <div className="flex w-full items-center gap-3 text-xs text-neutral-300">
         <span className="h-px flex-1 bg-brand-100" />
         atau
         <span className="h-px flex-1 bg-brand-100" />

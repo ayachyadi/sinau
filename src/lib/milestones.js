@@ -1,3 +1,5 @@
+import { modeOf } from "@/lib/quizModes";
+
 export const MILESTONE_DEFS = [
   {
     id: "first_practice",
@@ -37,7 +39,8 @@ export const MILESTONE_DEFS = [
     emoji: "💯",
     description: "Meraih nilai 100 dalam satu latihan.",
     target: 1,
-    progress: (attempts) => (attempts.some((a) => a.score === 100) ? 1 : 0),
+    // Latihan Topik (a short, single-topic session) doesn't count: it is much easier to ace.
+    progress: (attempts) => (attempts.some((a) => a.score === 100 && !a.focus) ? 1 : 0),
   },
   {
     id: "high_average",
@@ -57,17 +60,35 @@ export const MILESTONE_DEFS = [
     emoji: "🗺️",
     description: "Mencoba semua mata pelajaran yang tersedia.",
     target: 1,
-    progress: (attempts, subjectsCount) => {
+    // Counts every kind of session, so trying a subject only as an assessment
+    // still counts as having tried it.
+    progress: (attempts, subjectsCount, { all }) => {
       if (!subjectsCount) return 0;
-      const distinct = new Set(attempts.map((a) => a.subjectId)).size;
+      const distinct = new Set(all.map((a) => a.subjectId)).size;
       return distinct >= subjectsCount ? 1 : 0;
     },
   },
+  {
+    id: "first_assessment",
+    title: "Asesmen Pertama",
+    emoji: "🎓",
+    description: "Menyelesaikan asesmen pertama.",
+    target: 1,
+    progress: (attempts, subjectsCount, { assessments }) => assessments.length,
+  },
 ];
 
+// The "latihan" milestones are computed from practice sessions only (attempts
+// saved before modes existed have no `mode` and count as practice); assessments
+// have their own. `progress(practiceAttempts, subjectsCount, { all, assessments })`.
 export function computeMilestones(attempts, subjectsCount = 0) {
+  const practice = attempts.filter((a) => modeOf(a) === "practice");
+  const assessments = attempts.filter((a) => modeOf(a) === "assessment");
+  // "Ulang Soal Salah" sessions only revisit questions already attempted, so they
+  // don't count toward any milestone.
+  const counted = attempts.filter((a) => modeOf(a) !== "review");
   return MILESTONE_DEFS.map((def) => {
-    const progressValue = def.progress(attempts, subjectsCount);
+    const progressValue = def.progress(practice, subjectsCount, { all: counted, assessments });
     return {
       ...def,
       progressValue,

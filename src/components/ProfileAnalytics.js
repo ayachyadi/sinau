@@ -19,7 +19,7 @@ function computeSubjectBreakdown(attempts) {
     .sort((a, b) => b.count - a.count);
 }
 
-export default function ProfileAnalytics({ attempts }) {
+export default function ProfileAnalytics({ attempts, unit = "latihan" }) {
   const hasAttempts = attempts.length > 0;
   const averageScore = hasAttempts
     ? Math.round(attempts.reduce((sum, a) => sum + (a.score || 0), 0) / attempts.length)
@@ -36,42 +36,48 @@ export default function ProfileAnalytics({ attempts }) {
 
   return (
     <div className="flex flex-col gap-3">
-      <div className="grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-3 gap-2">
         <ScoreDonut score={averageScore} label="Rata-rata nilai" />
         <ScoreDonut score={lastScore} label="Nilai terakhir" />
+        <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
+          <span className="text-lg font-extrabold text-ink">{formatDuration(totalTimeSeconds)}</span>
+          <span className="text-xs text-neutral-600">Total waktu</span>
+        </div>
+      </div>
+
+      <div className="flex flex-col gap-2">
+        <div className="flex items-center justify-between rounded-xl2 bg-spark px-4 py-3">
+          <span className="text-sm font-semibold text-ink">Nilai Tertinggi</span>
+          <span className="flex items-center gap-1 text-xl font-extrabold text-ink">
+            <span aria-hidden="true">↑</span>
+            {hasAttempts ? highestScore : "-"}
+          </span>
+        </div>
+        <div className="flex items-center justify-between rounded-xl2 bg-brand-100 px-4 py-3">
+          <span className="text-sm font-semibold text-ink">Nilai Terendah</span>
+          <span className="flex items-center gap-1 text-xl font-extrabold text-ink">
+            <span aria-hidden="true">↓</span>
+            {hasAttempts ? lowestScore : "-"}
+          </span>
+        </div>
       </div>
 
       <div className="grid grid-cols-2 gap-2">
         <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
-          <span className="text-lg font-extrabold text-brand-700">{hasAttempts ? highestScore : "-"}</span>
-          <span className="text-xs text-brand-500">Nilai tertinggi</span>
+          <span className="text-lg font-extrabold text-ink">{attempts.length}</span>
+          <span className="text-xs text-neutral-600">Total {unit}</span>
         </div>
         <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
-          <span className="text-lg font-extrabold text-brand-700">{hasAttempts ? lowestScore : "-"}</span>
-          <span className="text-xs text-brand-500">Nilai terendah</span>
-        </div>
-        <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
-          <span className="text-lg font-extrabold text-brand-700">{attempts.length}</span>
-          <span className="text-xs text-brand-500">Total latihan</span>
-        </div>
-        <div className="card flex flex-col items-center justify-center gap-1 py-3 text-center">
-          <span className="text-lg font-extrabold text-brand-700">{formatDuration(totalTimeSeconds)}</span>
-          <span className="text-xs text-brand-500">Total waktu belajar</span>
+          <span className="text-lg font-extrabold text-ink">{formatDuration(averageTimeSeconds)}</span>
+          <span className="text-xs text-neutral-600">Rata-rata waktu/{unit}</span>
         </div>
       </div>
 
-      {hasAttempts && (
-        <div className="card flex items-center justify-between gap-3">
-          <span className="text-xs text-brand-500">Rata-rata waktu per latihan</span>
-          <span className="text-sm font-bold text-brand-700">{formatDuration(averageTimeSeconds)}</span>
-        </div>
-      )}
-
-      <ScoreTrendChart attempts={chronological} limit={20} />
+      <ScoreTrendChart attempts={chronological} limit={20} unit={unit} />
 
       <div>
         <h3 className="mb-2 text-sm font-bold text-brand-700">Per Mata Pelajaran</h3>
-        <SubjectBreakdownList breakdown={breakdown} />
+        <SubjectBreakdownList breakdown={breakdown} unit={unit} />
       </div>
     </div>
   );

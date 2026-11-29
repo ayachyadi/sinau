@@ -52,19 +52,19 @@ export default function EditProfileForm({ user, profile, onSaved, onCancel }) {
     <form onSubmit={handleSubmit} className="card flex flex-col gap-4">
       <div className="flex flex-col items-center gap-2">
         <Avatar url={previewUrl} name={childName} size={80} />
-        <label className="cursor-pointer text-xs font-semibold text-brand-500 underline">
+        <label className="cursor-pointer text-xs font-semibold text-neutral-500 underline">
           Ganti foto
           <input type="file" accept="image/*" className="hidden" onChange={handlePhotoChange} />
         </label>
       </div>
 
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Nama anak</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Nama anak</label>
         <input className="input-field" value={childName} onChange={(e) => setChildName(e.target.value)} />
       </div>
 
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Kelas</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Kelas</label>
         <select className="input-field" value={grade} onChange={(e) => setGrade(e.target.value)}>
           {GRADE_OPTIONS.map((g) => (
             <option key={g.value} value={g.value}>

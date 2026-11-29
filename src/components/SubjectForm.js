@@ -28,7 +28,7 @@ export default function SubjectForm({ onCreate, onCancel }) {
   return (
     <form onSubmit={handleSubmit} className="card flex flex-col gap-3">
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Nama mata pelajaran</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Nama mata pelajaran</label>
         <input
           className="input-field"
           value={name}
@@ -37,7 +37,7 @@ export default function SubjectForm({ onCreate, onCancel }) {
         />
       </div>
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Durasi latihan (menit)</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Durasi latihan (menit)</label>
         <input
           type="number"
           min={1}

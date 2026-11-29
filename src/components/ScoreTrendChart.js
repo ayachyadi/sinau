@@ -4,11 +4,11 @@ import { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "rec
 import { formatDate } from "@/lib/date";
 
 // Expects attempts sorted oldest -> newest.
-export default function ScoreTrendChart({ attempts, limit = 10 }) {
+export default function ScoreTrendChart({ attempts, limit = 10, unit = "latihan" }) {
   if (attempts.length < 2) {
     return (
-      <div className="card flex h-40 items-center justify-center text-center text-xs text-brand-400">
-        Kerjakan minimal 2 latihan untuk melihat tren nilai.
+      <div className="card flex h-40 items-center justify-center text-center text-xs text-neutral-400">
+        Kerjakan minimal 2 {unit} untuk melihat tren nilai.
       </div>
     );
   }
@@ -20,24 +20,24 @@ export default function ScoreTrendChart({ attempts, limit = 10 }) {
 
   return (
     <div className="card">
-      <p className="mb-2 text-xs font-semibold text-brand-500">
-        Tren Nilai ({data.length} latihan terakhir)
+      <p className="mb-2 text-xs font-semibold text-neutral-500">
+        Tren Nilai ({data.length} {unit} terakhir)
       </p>
       <div className="h-40">
         <ResponsiveContainer width="100%" height="100%">
           <LineChart data={data} margin={{ top: 5, right: 8, bottom: 0, left: -20 }}>
-            <XAxis dataKey="label" tick={{ fontSize: 10, fill: "#7ad99f" }} axisLine={false} tickLine={false} />
-            <YAxis domain={[0, 100]} tick={{ fontSize: 10, fill: "#7ad99f" }} axisLine={false} tickLine={false} />
+            <XAxis dataKey="label" tick={{ fontSize: 10, fill: "#ffa57d" }} axisLine={false} tickLine={false} />
+            <YAxis domain={[0, 100]} tick={{ fontSize: 10, fill: "#ffa57d" }} axisLine={false} tickLine={false} />
             <Tooltip
-              contentStyle={{ fontSize: 12, borderRadius: 8, borderColor: "#aeeac2" }}
+              contentStyle={{ fontSize: 12, borderRadius: 8, borderColor: "#ffc7ad" }}
               formatter={(value) => [value, "Nilai"]}
             />
             <Line
               type="monotone"
               dataKey="score"
-              stroke="#26a862"
+              stroke="#f75b2b"
               strokeWidth={2.5}
-              dot={{ r: 3, fill: "#26a862" }}
+              dot={{ r: 3, fill: "#f75b2b" }}
               activeDot={{ r: 5 }}
               isAnimationActive={false}
             />

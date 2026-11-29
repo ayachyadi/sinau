@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/hooks/useAuth";
-import { ADMIN_UID, gradeLabel } from "@/lib/constants";
+import { gradeLabel } from "@/lib/constants";
 import { addQuestions, fetchSubject } from "@/lib/questionBank";
 import { fileToResizedImage } from "@/lib/image";
 import LoadingScreen from "@/components/LoadingScreen";
@@ -13,7 +13,7 @@ import AIQuestionPreviewItem from "@/components/AIQuestionPreviewItem";
 export default function AIGenerateQuestionsPage() {
   const { grade, subjectId } = useParams();
   const router = useRouter();
-  const { user, loading } = useAuth();
+  const { user, loading, canManageBank } = useAuth();
 
   const [subject, setSubject] = useState(null);
   const [subjectLoading, setSubjectLoading] = useState(true);
@@ -28,18 +28,18 @@ export default function AIGenerateQuestionsPage() {
   const [savedCount, setSavedCount] = useState(null);
 
   useEffect(() => {
-    if (!loading && (!user || user.uid !== ADMIN_UID)) {
+    if (!loading && (!user || !canManageBank)) {
       router.replace("/dashboard");
     }
-  }, [loading, user, router]);
+  }, [loading, user, canManageBank, router]);
 
   useEffect(() => {
-    if (user?.uid !== ADMIN_UID) return;
+    if (!user || !canManageBank) return;
     (async () => {
       setSubject(await fetchSubject(grade, subjectId));
       setSubjectLoading(false);
     })();
-  }, [user, grade, subjectId]);
+  }, [user, canManageBank, grade, subjectId]);
 
   async function handleFileChange(e) {
     const file = e.target.files?.[0];
@@ -62,9 +62,11 @@ export default function AIGenerateQuestionsPage() {
     setError("");
     setGeneratedQuestions(null);
     try {
+      // The API route checks the caller's role server-side, so send the ID token.
+      const idToken = await user.getIdToken();
       const res = await fetch("/api/generate-questions", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
         body: JSON.stringify({
           imageBase64: imageData.base64,
           mimeType: imageData.mimeType,
@@ -96,7 +98,7 @@ export default function AIGenerateQuestionsPage() {
     setSaving(true);
     setError("");
     try {
-      await addQuestions(grade, subjectId, selected);
+      await addQuestions(grade, subjectId, subject.name, selected, "ai");
       setSavedCount(selected.length);
       setGeneratedQuestions(null);
       setImageData(null);
@@ -108,12 +110,12 @@ export default function AIGenerateQuestionsPage() {
     }
   }
 
-  if (loading || !user || user.uid !== ADMIN_UID || subjectLoading) return <LoadingScreen />;
+  if (loading || !user || !canManageBank || subjectLoading) return <LoadingScreen />;
 
   if (!subject) {
     return (
       <main className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
-        <p className="text-sm text-brand-600">Mata pelajaran tidak ditemukan.</p>
+        <p className="text-sm text-neutral-600">Mata pelajaran tidak ditemukan.</p>
         <BackButton href="/admin" label="Kembali ke Kelola Bank Soal" />
       </main>
     );
@@ -127,20 +129,21 @@ export default function AIGenerateQuestionsPage() {
         <BackButton href={`/admin/${grade}/${subjectId}`} />
         <div>
           <h1 className="text-xl font-bold text-brand-800">Buat Soal dengan AI</h1>
-          <p className="text-xs text-brand-500">
+          <p className="text-xs text-neutral-500">
             {subject.name} · {gradeLabel(grade)}
           </p>
         </div>
       </header>
 
       {savedCount !== null && (
-        <div className="card border-l-4 border-l-brand-500 text-sm text-brand-700">
-          {savedCount} soal berhasil ditambahkan ke bank soal. Buka daftar soal untuk meninjau atau mengedit.
+        <div className="card border-l-4 border-l-brand-500 text-sm text-neutral-800">
+          {savedCount} soal berhasil ditambahkan sebagai <strong>Draft</strong>. Buka daftar soal untuk
+          meninjau, lalu tandai Direview dan Publish sebelum muncul di latihan anak.
         </div>
       )}
 
       <div className="card flex flex-col gap-3">
-        <label className="mb-1 block text-sm font-medium text-brand-800">
+        <label className="mb-1 block text-sm font-medium text-neutral-800">
           Ambil foto atau unggah gambar materi
         </label>
         <input
@@ -168,8 +171,10 @@ export default function AIGenerateQuestionsPage() {
           <h2 className="text-sm font-bold text-brand-700">
             Hasil AI ({selectedCount}/{generatedQuestions.length} dipilih)
           </h2>
-          <p className="text-xs text-brand-400">
-            Hapus centang soal yang tidak ingin ditambahkan, lalu simpan.
+          <p className="text-xs text-neutral-400">
+            Hapus centang soal yang tidak ingin ditambahkan, lalu simpan. Soal yang ditambahkan akan
+            tersimpan sebagai <strong>Draft</strong> — perlu ditandai Direview lalu Publish dulu di daftar
+            soal sebelum bisa muncul di latihan anak.
           </p>
           {generatedQuestions.map((q) => (
             <AIQuestionPreviewItem

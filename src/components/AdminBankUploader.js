@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { GRADE_OPTIONS, QUESTION_TYPES } from "@/lib/constants";
-import { upsertSubject } from "@/lib/questionBank";
+import { upsertSubjectWithQuestions } from "@/lib/questionBank";
 
 function validateSubject(subject) {
   if (!subject.id || !subject.name || !Array.isArray(subject.questions)) {
@@ -61,7 +61,7 @@ export default function AdminBankUploader({ onDone }) {
 
       for (const subject of subjects) {
         setStatus(`Menyimpan ${subject.name}...`);
-        await upsertSubject(grade, subject);
+        await upsertSubjectWithQuestions(grade, subject);
       }
 
       setStatus(`Berhasil menyimpan ${subjects.length} mata pelajaran untuk Kelas ${grade}.`);
@@ -77,7 +77,7 @@ export default function AdminBankUploader({ onDone }) {
   return (
     <div className="card flex flex-col gap-3">
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Kelas tujuan</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Kelas tujuan</label>
         <select className="input-field" value={grade} onChange={(e) => setGrade(e.target.value)}>
           {GRADE_OPTIONS.map((g) => (
             <option key={g.value} value={g.value}>
@@ -88,16 +88,20 @@ export default function AdminBankUploader({ onDone }) {
       </div>
 
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Unggah file JSON bank soal</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Unggah file JSON bank soal</label>
         <input type="file" accept="application/json" onChange={handleFile} disabled={busy} className="text-sm" />
+        <p className="mt-1 text-xs text-neutral-500">
+          Mengunggah ulang untuk mata pelajaran yang sama akan mengganti seluruh soal lamanya dengan isi
+          file ini (bukan menambahkan).
+        </p>
       </div>
 
-      {status && <p className="text-sm text-brand-600">{status}</p>}
+      {status && <p className="text-sm text-neutral-700">{status}</p>}
 
       <a
         href="/templates/question-bank-template.json"
         download
-        className="text-xs font-semibold text-brand-400 underline"
+        className="text-xs font-semibold text-neutral-400 underline"
       >
         Unduh template JSON
       </a>

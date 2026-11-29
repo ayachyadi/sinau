@@ -20,6 +20,8 @@
           "id": "01-01",
           "number": 1,
           "type": "PG",
+          "topic": "Sikap Membaca, Menulis, dan Berkenalan",
+          "difficulty": "mudah",
           "question": "Cara membaca buku yang baik adalah …",
           "options": [
             {
@@ -46,6 +48,8 @@
           "id": "01-02",
           "number": 2,
           "type": "PG",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "mudah",
           "question": "Tanda baca yang digunakan di akhir kalimat tanya adalah …",
           "options": [
             {
@@ -72,6 +76,8 @@
           "id": "01-03",
           "number": 3,
           "type": "PG",
+          "topic": "Huruf dan Suku Kata",
+          "difficulty": "sedang",
           "question": "Kata yang diawali suku kata 'ba-' adalah …",
           "options": [
             {
@@ -98,6 +104,8 @@
           "id": "01-04",
           "number": 4,
           "type": "PG",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "sedang",
           "question": "Kalimat yang merupakan kalimat ajakan adalah …",
           "options": [
             {
@@ -124,6 +132,8 @@
           "id": "01-05",
           "number": 5,
           "type": "PG",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "sedang",
           "question": "Kalimat perintah yang tepat adalah …",
           "options": [
             {
@@ -150,6 +160,8 @@
           "id": "01-06",
           "number": 6,
           "type": "PG",
+          "topic": "Sikap Membaca, Menulis, dan Berkenalan",
+          "difficulty": "mudah",
           "question": "Sikap yang baik saat berkenalan adalah …",
           "options": [
             {
@@ -176,6 +188,8 @@
           "id": "01-07",
           "number": 7,
           "type": "PG",
+          "topic": "Sikap Membaca, Menulis, dan Berkenalan",
+          "difficulty": "mudah",
           "question": "Posisi tubuh saat menulis sebaiknya …",
           "options": [
             {
@@ -202,6 +216,8 @@
           "id": "01-08",
           "number": 8,
           "type": "PG",
+          "topic": "Huruf dan Suku Kata",
+          "difficulty": "sedang",
           "question": "Huruf vokal dalam bahasa Indonesia adalah …",
           "options": [
             {
@@ -228,6 +244,8 @@
           "id": "01-09",
           "number": 9,
           "type": "BS",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "mudah",
           "question": "Kalimat 'Tolong rapikan meja!' termasuk kalimat perintah.",
           "options": [
             {
@@ -246,6 +264,8 @@
           "id": "01-10",
           "number": 10,
           "type": "BS",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "sedang",
           "question": "Tanda tanya digunakan untuk mengakhiri kalimat berita.",
           "options": [
             {
@@ -264,6 +284,8 @@
           "id": "01-11",
           "number": 11,
           "type": "ISIAN",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "sedang",
           "question": "Lengkapi: Ibu berkata, '___ makan sebelum bermain.'",
           "options": [],
           "correct_answer": "ayo",
@@ -273,6 +295,8 @@
           "id": "01-12",
           "number": 12,
           "type": "ISIAN",
+          "topic": "Huruf dan Suku Kata",
+          "difficulty": "sulit",
           "question": "Sebutkan satu contoh kata yang dimulai dengan suku kata 'ma-'.",
           "options": [],
           "correct_answer": "mata",
@@ -282,6 +306,8 @@
           "id": "01-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Kalimat dan Tanda Baca",
+          "difficulty": "mudah",
           "question": "Tanda baca pada akhir kalimat berita biasanya adalah tanda …",
           "options": [],
           "correct_answer": "titik",
@@ -291,6 +317,8 @@
           "id": "01-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Sikap Membaca, Menulis, dan Berkenalan",
+          "difficulty": "sulit",
           "question": "Sebutkan satu contoh sikap sopan saat berkenalan.",
           "options": [],
           "correct_answer": "tersenyum",
@@ -300,6 +328,8 @@
           "id": "01-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Sikap Membaca, Menulis, dan Berkenalan",
+          "difficulty": "sulit",
           "question": "Apa yang harus dilakukan agar mata tetap sehat saat membaca?",
           "options": [],
           "correct_answer": "membaca dengan cahaya cukup",
@@ -317,6 +347,8 @@
           "id": "02-01",
           "number": 1,
           "type": "PG",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "mudah",
           "question": "Lambang bilangan untuk 'delapan' adalah …",
           "options": [
             {
@@ -343,6 +375,8 @@
           "id": "02-02",
           "number": 2,
           "type": "PG",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "mudah",
           "question": "Bilangan setelah 12 adalah …",
           "options": [
             {
@@ -369,6 +403,8 @@
           "id": "02-03",
           "number": 3,
           "type": "PG",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "sedang",
           "question": "Bilangan sebelum 20 adalah …",
           "options": [
             {
@@ -395,6 +431,8 @@
           "id": "02-04",
           "number": 4,
           "type": "PG",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "mudah",
           "question": "5 + 3 = …",
           "options": [
             {
@@ -421,6 +459,8 @@
           "id": "02-05",
           "number": 5,
           "type": "PG",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "sedang",
           "question": "9 - 4 = …",
           "options": [
             {
@@ -447,6 +487,8 @@
           "id": "02-06",
           "number": 6,
           "type": "PG",
+          "topic": "Membandingkan dan Mengurutkan Bilangan",
+          "difficulty": "mudah",
           "question": "Bilangan yang lebih besar adalah …",
           "options": [
             {
@@ -473,6 +515,8 @@
           "id": "02-07",
           "number": 7,
           "type": "PG",
+          "topic": "Membandingkan dan Mengurutkan Bilangan",
+          "difficulty": "sulit",
           "question": "Urutan yang benar dari kecil ke besar adalah …",
           "options": [
             {
@@ -499,6 +543,8 @@
           "id": "02-08",
           "number": 8,
           "type": "PG",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "sedang",
           "question": "Urutan 10, 11, 12, … dilanjutkan dengan …",
           "options": [
             {
@@ -525,6 +571,8 @@
           "id": "02-09",
           "number": 9,
           "type": "PG",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "sedang",
           "question": "Ada 6 apel. Ditambah 2 apel. Jumlahnya …",
           "options": [
             {
@@ -551,6 +599,8 @@
           "id": "02-10",
           "number": 10,
           "type": "PG",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "sulit",
           "question": "Ada 9 balon, 3 pecah. Sisa balon …",
           "options": [
             {
@@ -577,6 +627,8 @@
           "id": "02-11",
           "number": 11,
           "type": "BS",
+          "topic": "Membandingkan dan Mengurutkan Bilangan",
+          "difficulty": "mudah",
           "question": "14 lebih besar daripada 9.",
           "options": [
             {
@@ -595,6 +647,8 @@
           "id": "02-12",
           "number": 12,
           "type": "BS",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "sedang",
           "question": "7 + 2 = 10.",
           "options": [
             {
@@ -613,6 +667,8 @@
           "id": "02-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "sedang",
           "question": "Bilangan setelah 18 adalah …",
           "options": [],
           "correct_answer": "19",
@@ -622,6 +678,8 @@
           "id": "02-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Bilangan dan Urutannya",
+          "difficulty": "sedang",
           "question": "Bilangan sebelum 15 adalah …",
           "options": [],
           "correct_answer": "14",
@@ -631,6 +689,8 @@
           "id": "02-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Penjumlahan dan Pengurangan",
+          "difficulty": "sedang",
           "question": "4 + 5 = …",
           "options": [],
           "correct_answer": "9",
@@ -648,6 +708,8 @@
           "id": "03-01",
           "number": 1,
           "type": "PG",
+          "topic": "Penglihatan dan Pendengaran",
+          "difficulty": "mudah",
           "question": "Bagian tubuh untuk melihat adalah …",
           "options": [
             {
@@ -674,6 +736,8 @@
           "id": "03-02",
           "number": 2,
           "type": "PG",
+          "topic": "Penglihatan dan Pendengaran",
+          "difficulty": "mudah",
           "question": "Kita menggunakan telinga untuk …",
           "options": [
             {
@@ -700,6 +764,8 @@
           "id": "03-03",
           "number": 3,
           "type": "PG",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "mudah",
           "question": "Hidung membantu kita …",
           "options": [
             {
@@ -726,6 +792,8 @@
           "id": "03-04",
           "number": 4,
           "type": "PG",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "mudah",
           "question": "Lidah membantu kita mengenali …",
           "options": [
             {
@@ -752,6 +820,8 @@
           "id": "03-05",
           "number": 5,
           "type": "PG",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "mudah",
           "question": "Kulit membantu kita merasakan …",
           "options": [
             {
@@ -778,6 +848,8 @@
           "id": "03-06",
           "number": 6,
           "type": "PG",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "sedang",
           "question": "Contoh bau yang menyenangkan bagi sebagian orang adalah …",
           "options": [
             {
@@ -804,6 +876,8 @@
           "id": "03-07",
           "number": 7,
           "type": "PG",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "sedang",
           "question": "Agar mata tetap sehat, kita sebaiknya …",
           "options": [
             {
@@ -830,6 +904,8 @@
           "id": "03-08",
           "number": 8,
           "type": "PG",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "sedang",
           "question": "Cara merawat telinga yang benar adalah …",
           "options": [
             {
@@ -856,6 +932,8 @@
           "id": "03-09",
           "number": 9,
           "type": "PG",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "mudah",
           "question": "Gigi digunakan untuk …",
           "options": [
             {
@@ -882,6 +960,8 @@
           "id": "03-10",
           "number": 10,
           "type": "PG",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "sedang",
           "question": "Makanan yang terlalu pedas dapat membuat lidah terasa …",
           "options": [
             {
@@ -908,6 +988,8 @@
           "id": "03-11",
           "number": 11,
           "type": "BS",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "mudah",
           "question": "Mencuci tangan sebelum makan membantu menjaga kebersihan tubuh.",
           "options": [
             {
@@ -926,6 +1008,8 @@
           "id": "03-12",
           "number": 12,
           "type": "BS",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "mudah",
           "question": "Kita boleh membaca buku di tempat yang sangat gelap.",
           "options": [
             {
@@ -944,6 +1028,8 @@
           "id": "03-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Menjaga Kesehatan Tubuh",
+          "difficulty": "sulit",
           "question": "Sebutkan satu cara merawat gigi.",
           "options": [],
           "correct_answer": "menggosok gigi",
@@ -953,6 +1039,8 @@
           "id": "03-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Penglihatan dan Pendengaran",
+          "difficulty": "mudah",
           "question": "Indra untuk mendengar adalah …",
           "options": [],
           "correct_answer": "telinga",
@@ -962,6 +1050,8 @@
           "id": "03-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Penciuman, Pengecapan, dan Peraba",
+          "difficulty": "mudah",
           "question": "Indra untuk mencium bau adalah …",
           "options": [],
           "correct_answer": "hidung",
@@ -979,6 +1069,8 @@
           "id": "04-01",
           "number": 1,
           "type": "PG",
+          "topic": "Greetings and Introductions",
+          "difficulty": "mudah",
           "question": "'Good morning' means …",
           "options": [
             {
@@ -1005,6 +1097,8 @@
           "id": "04-02",
           "number": 2,
           "type": "PG",
+          "topic": "Greetings and Introductions",
+          "difficulty": "mudah",
           "question": "'Hello' is used to …",
           "options": [
             {
@@ -1031,6 +1125,8 @@
           "id": "04-03",
           "number": 3,
           "type": "PG",
+          "topic": "Greetings and Introductions",
+          "difficulty": "sedang",
           "question": "The correct answer to 'What is your name?' is …",
           "options": [
             {
@@ -1057,6 +1153,8 @@
           "id": "04-04",
           "number": 4,
           "type": "PG",
+          "topic": "Shapes",
+          "difficulty": "sedang",
           "question": "Which one is a shape?",
           "options": [
             {
@@ -1083,6 +1181,8 @@
           "id": "04-05",
           "number": 5,
           "type": "PG",
+          "topic": "Shapes",
+          "difficulty": "mudah",
           "question": "A shape with three sides is a …",
           "options": [
             {
@@ -1109,6 +1209,8 @@
           "id": "04-06",
           "number": 6,
           "type": "PG",
+          "topic": "Everyday Vocabulary",
+          "difficulty": "mudah",
           "question": "Which word means 'gunting'?",
           "options": [
             {
@@ -1135,6 +1237,8 @@
           "id": "04-07",
           "number": 7,
           "type": "PG",
+          "topic": "Everyday Vocabulary",
+          "difficulty": "mudah",
           "question": "Which word means 'kertas'?",
           "options": [
             {
@@ -1161,6 +1265,8 @@
           "id": "04-08",
           "number": 8,
           "type": "PG",
+          "topic": "Everyday Vocabulary",
+          "difficulty": "sedang",
           "question": "Choose the correct word: 'I have two …'",
           "options": [
             {
@@ -1187,6 +1293,8 @@
           "id": "04-09",
           "number": 9,
           "type": "BS",
+          "topic": "Greetings and Introductions",
+          "difficulty": "mudah",
           "question": "'Goodbye' can be used when leaving someone.",
           "options": [
             {
@@ -1205,6 +1313,8 @@
           "id": "04-10",
           "number": 10,
           "type": "BS",
+          "topic": "Shapes",
+          "difficulty": "mudah",
           "question": "'Circle' means segitiga.",
           "options": [
             {
@@ -1223,6 +1333,8 @@
           "id": "04-11",
           "number": 11,
           "type": "ISIAN",
+          "topic": "Greetings and Introductions",
+          "difficulty": "sedang",
           "question": "Complete: My name ___ Rina.",
           "options": [],
           "correct_answer": "is",
@@ -1232,6 +1344,8 @@
           "id": "04-12",
           "number": 12,
           "type": "ISIAN",
+          "topic": "Everyday Vocabulary",
+          "difficulty": "mudah",
           "question": "Translate 'book' into Indonesian.",
           "options": [],
           "correct_answer": "buku",
@@ -1241,6 +1355,8 @@
           "id": "04-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Shapes",
+          "difficulty": "sedang",
           "question": "Name this shape with four equal sides: …",
           "options": [],
           "correct_answer": "square",
@@ -1250,6 +1366,8 @@
           "id": "04-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Greetings and Introductions",
+          "difficulty": "sedang",
           "question": "Complete: Hello, my ___ is Budi.",
           "options": [],
           "correct_answer": "name",
@@ -1259,6 +1377,8 @@
           "id": "04-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Greetings and Introductions",
+          "difficulty": "sulit",
           "question": "What do you say when you meet your teacher in the morning?",
           "options": [],
           "correct_answer": "good morning",
@@ -1276,6 +1396,8 @@
           "id": "05-01",
           "number": 1,
           "type": "PG",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "sedang",
           "question": "السلام عليكم dibaca …",
           "options": [
             {
@@ -1302,6 +1424,8 @@
           "id": "05-02",
           "number": 2,
           "type": "PG",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "sedang",
           "question": "Jawaban yang tepat untuk السلام عليكم adalah …",
           "options": [
             {
@@ -1328,6 +1452,8 @@
           "id": "05-03",
           "number": 3,
           "type": "PG",
+          "topic": "Kosakata (Mufradat)",
+          "difficulty": "sedang",
           "question": "Nama dalam bahasa Arab adalah …",
           "options": [
             {
@@ -1354,6 +1480,8 @@
           "id": "05-04",
           "number": 4,
           "type": "PG",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "mudah",
           "question": "'Terima kasih' dalam bahasa Arab adalah …",
           "options": [
             {
@@ -1380,6 +1508,8 @@
           "id": "05-05",
           "number": 5,
           "type": "PG",
+          "topic": "Huruf Hijaiyah",
+          "difficulty": "mudah",
           "question": "Huruf hijaiyah berikut yang benar adalah …",
           "options": [
             {
@@ -1406,6 +1536,8 @@
           "id": "05-06",
           "number": 6,
           "type": "PG",
+          "topic": "Huruf Hijaiyah",
+          "difficulty": "mudah",
           "question": "Huruf ا disebut …",
           "options": [
             {
@@ -1432,6 +1564,8 @@
           "id": "05-07",
           "number": 7,
           "type": "PG",
+          "topic": "Huruf Hijaiyah",
+          "difficulty": "mudah",
           "question": "Huruf ب disebut …",
           "options": [
             {
@@ -1458,6 +1592,8 @@
           "id": "05-08",
           "number": 8,
           "type": "PG",
+          "topic": "Huruf Hijaiyah",
+          "difficulty": "mudah",
           "question": "Huruf ت disebut …",
           "options": [
             {
@@ -1484,6 +1620,8 @@
           "id": "05-09",
           "number": 9,
           "type": "PG",
+          "topic": "Kosakata (Mufradat)",
+          "difficulty": "sedang",
           "question": "Kata كتاب berarti …",
           "options": [
             {
@@ -1510,6 +1648,8 @@
           "id": "05-10",
           "number": 10,
           "type": "PG",
+          "topic": "Kosakata (Mufradat)",
+          "difficulty": "sedang",
           "question": "Kata قلم berarti …",
           "options": [
             {
@@ -1536,6 +1676,8 @@
           "id": "05-11",
           "number": 11,
           "type": "BS",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "mudah",
           "question": "الحمد لله termasuk ungkapan yang baik.",
           "options": [
             {
@@ -1554,6 +1696,8 @@
           "id": "05-12",
           "number": 12,
           "type": "BS",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "mudah",
           "question": "شكرا berarti 'selamat pagi'.",
           "options": [
             {
@@ -1572,6 +1716,8 @@
           "id": "05-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Huruf Hijaiyah",
+          "difficulty": "sedang",
           "question": "Tuliskan huruf Arab untuk 'alif'.",
           "options": [],
           "correct_answer": "ا",
@@ -1581,6 +1727,8 @@
           "id": "05-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Kosakata (Mufradat)",
+          "difficulty": "sedang",
           "question": "Apa arti كلمة اسم?",
           "options": [],
           "correct_answer": "nama",
@@ -1590,6 +1738,8 @@
           "id": "05-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Salam dan Ungkapan Sehari-hari",
+          "difficulty": "sulit",
           "question": "Tuliskan bacaan شكرا.",
           "options": [],
           "correct_answer": "syukran",
@@ -1607,6 +1757,8 @@
           "id": "06-01",
           "number": 1,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "mudah",
           "question": "Rukun Islam yang pertama adalah …",
           "options": [
             {
@@ -1633,6 +1785,8 @@
           "id": "06-02",
           "number": 2,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "sedang",
           "question": "Salat wajib dalam sehari semalam berjumlah …",
           "options": [
             {
@@ -1659,6 +1813,8 @@
           "id": "06-03",
           "number": 3,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "mudah",
           "question": "Puasa Ramadan dilakukan pada bulan …",
           "options": [
             {
@@ -1685,6 +1841,8 @@
           "id": "06-04",
           "number": 4,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "mudah",
           "question": "Zakat termasuk …",
           "options": [
             {
@@ -1711,6 +1869,8 @@
           "id": "06-05",
           "number": 5,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "mudah",
           "question": "Ibadah haji dilaksanakan di …",
           "options": [
             {
@@ -1737,6 +1897,8 @@
           "id": "06-06",
           "number": 6,
           "type": "PG",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "sedang",
           "question": "Kalimat syahadat berkaitan dengan …",
           "options": [
             {
@@ -1763,6 +1925,8 @@
           "id": "06-07",
           "number": 7,
           "type": "PG",
+          "topic": "Kisah Nabi Adam a.s.",
+          "difficulty": "sedang",
           "question": "Nabi pertama yang diciptakan Allah Swt. adalah …",
           "options": [
             {
@@ -1789,6 +1953,8 @@
           "id": "06-08",
           "number": 8,
           "type": "PG",
+          "topic": "Kisah Nabi Adam a.s.",
+          "difficulty": "mudah",
           "question": "Pasangan Nabi Adam a.s. adalah …",
           "options": [
             {
@@ -1815,6 +1981,8 @@
           "id": "06-09",
           "number": 9,
           "type": "PG",
+          "topic": "Kisah Nabi Adam a.s.",
+          "difficulty": "sedang",
           "question": "Makhluk yang menolak perintah Allah Swt. untuk bersujud kepada Adam adalah …",
           "options": [
             {
@@ -1841,6 +2009,8 @@
           "id": "06-10",
           "number": 10,
           "type": "PG",
+          "topic": "Nabi Muhammad saw.",
+          "difficulty": "sulit",
           "question": "Nabi Muhammad saw. lahir pada tahun yang dikenal sebagai …",
           "options": [
             {
@@ -1867,6 +2037,8 @@
           "id": "06-11",
           "number": 11,
           "type": "BS",
+          "topic": "Nabi Muhammad saw.",
+          "difficulty": "mudah",
           "question": "Nabi Muhammad saw. adalah nabi dan rasul terakhir.",
           "options": [
             {
@@ -1885,6 +2057,8 @@
           "id": "06-12",
           "number": 12,
           "type": "BS",
+          "topic": "Kisah Nabi Adam a.s.",
+          "difficulty": "mudah",
           "question": "Iblis menaati perintah Allah untuk bersujud kepada Nabi Adam a.s.",
           "options": [
             {
@@ -1903,6 +2077,8 @@
           "id": "06-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Rukun Islam dan Ibadah",
+          "difficulty": "sulit",
           "question": "Sebutkan salah satu Rukun Islam.",
           "options": [],
           "correct_answer": "salat",
@@ -1912,6 +2088,8 @@
           "id": "06-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Nabi Muhammad saw.",
+          "difficulty": "sedang",
           "question": "Siapa ibu Nabi Muhammad saw.?",
           "options": [],
           "correct_answer": "Aminah",
@@ -1921,6 +2099,8 @@
           "id": "06-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Nabi Muhammad saw.",
+          "difficulty": "sulit",
           "question": "Siapa kakek Nabi Muhammad saw.?",
           "options": [],
           "correct_answer": "Abdul Muthalib",
@@ -1938,6 +2118,8 @@
           "id": "07-01",
           "number": 1,
           "type": "PG",
+          "topic": "Berpikir Komputasional dan Algoritma",
+          "difficulty": "sedang",
           "question": "Berpikir komputasional membantu kita …",
           "options": [
             {
@@ -1964,6 +2146,8 @@
           "id": "07-02",
           "number": 2,
           "type": "PG",
+          "topic": "Berpikir Komputasional dan Algoritma",
+          "difficulty": "mudah",
           "question": "Urutan langkah untuk menyelesaikan masalah disebut …",
           "options": [
             {
@@ -1990,6 +2174,8 @@
           "id": "07-03",
           "number": 3,
           "type": "PG",
+          "topic": "Berpikir Komputasional dan Algoritma",
+          "difficulty": "mudah",
           "question": "Saat membuat jus, langkah pertama yang tepat adalah …",
           "options": [
             {
@@ -2016,6 +2202,8 @@
           "id": "07-04",
           "number": 4,
           "type": "PG",
+          "topic": "Pola dan Pengelompokan",
+          "difficulty": "sedang",
           "question": "Pola 2, 4, 6, 8, … dilanjutkan dengan …",
           "options": [
             {
@@ -2042,6 +2230,8 @@
           "id": "07-05",
           "number": 5,
           "type": "PG",
+          "topic": "Pola dan Pengelompokan",
+          "difficulty": "sedang",
           "question": "Pola 1, 3, 5, 7, … dilanjutkan dengan …",
           "options": [
             {
@@ -2068,6 +2258,8 @@
           "id": "07-06",
           "number": 6,
           "type": "PG",
+          "topic": "Pola dan Pengelompokan",
+          "difficulty": "sulit",
           "question": "Jika pola gambar bertambah satu bentuk setiap langkah, kita perlu mencari …",
           "options": [
             {
@@ -2094,6 +2286,8 @@
           "id": "07-07",
           "number": 7,
           "type": "PG",
+          "topic": "Pola dan Pengelompokan",
+          "difficulty": "sedang",
           "question": "Mengelompokkan benda berdasarkan warna merupakan kegiatan …",
           "options": [
             {
@@ -2120,6 +2314,8 @@
           "id": "07-08",
           "number": 8,
           "type": "PG",
+          "topic": "Komunikasi dan Sikap Bijak",
+          "difficulty": "mudah",
           "question": "Telepon dapat digunakan untuk …",
           "options": [
             {
@@ -2146,6 +2342,8 @@
           "id": "07-09",
           "number": 9,
           "type": "PG",
+          "topic": "Komunikasi dan Sikap Bijak",
+          "difficulty": "sedang",
           "question": "Ketika mendapat pesan yang belum jelas, sebaiknya …",
           "options": [
             {
@@ -2172,6 +2370,8 @@
           "id": "07-10",
           "number": 10,
           "type": "PG",
+          "topic": "Komunikasi dan Sikap Bijak",
+          "difficulty": "mudah",
           "question": "Jika lantai basah dan licin, tindakan yang tepat adalah …",
           "options": [
             {
@@ -2198,6 +2398,8 @@
           "id": "07-11",
           "number": 11,
           "type": "BS",
+          "topic": "Berpikir Komputasional dan Algoritma",
+          "difficulty": "mudah",
           "question": "Algoritma adalah urutan langkah untuk menyelesaikan suatu masalah.",
           "options": [
             {
@@ -2216,6 +2418,8 @@
           "id": "07-12",
           "number": 12,
           "type": "BS",
+          "topic": "Komunikasi dan Sikap Bijak",
+          "difficulty": "sedang",
           "question": "Kita sebaiknya menyebarkan semua informasi yang kita terima tanpa memeriksa.",
           "options": [
             {
@@ -2234,6 +2438,8 @@
           "id": "07-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Komunikasi dan Sikap Bijak",
+          "difficulty": "sulit",
           "question": "Sebutkan alat komunikasi yang dapat digunakan untuk menelepon.",
           "options": [],
           "correct_answer": "telepon",
@@ -2243,6 +2449,8 @@
           "id": "07-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Berpikir Komputasional dan Algoritma",
+          "difficulty": "sedang",
           "question": "Apa nama urutan langkah yang teratur untuk menyelesaikan masalah?",
           "options": [],
           "correct_answer": "algoritma",
@@ -2252,6 +2460,8 @@
           "id": "07-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Pola dan Pengelompokan",
+          "difficulty": "sedang",
           "question": "Pola 5, 10, 15, … angka berikutnya adalah …",
           "options": [],
           "correct_answer": "20",
@@ -2269,6 +2479,8 @@
           "id": "08-01",
           "number": 1,
           "type": "PG",
+          "topic": "Simbol Negara",
+          "difficulty": "mudah",
           "question": "Lagu kebangsaan Indonesia adalah …",
           "options": [
             {
@@ -2295,6 +2507,8 @@
           "id": "08-02",
           "number": 2,
           "type": "PG",
+          "topic": "Simbol Negara",
+          "difficulty": "mudah",
           "question": "Lambang negara Indonesia adalah …",
           "options": [
             {
@@ -2321,6 +2535,8 @@
           "id": "08-03",
           "number": 3,
           "type": "PG",
+          "topic": "Simbol Negara",
+          "difficulty": "mudah",
           "question": "Warna bendera Indonesia adalah …",
           "options": [
             {
@@ -2347,6 +2563,8 @@
           "id": "08-04",
           "number": 4,
           "type": "PG",
+          "topic": "Pancasila dan Sila-silanya",
+          "difficulty": "sedang",
           "question": "Bunyi sila ke-2 Pancasila adalah …",
           "options": [
             {
@@ -2373,6 +2591,8 @@
           "id": "08-05",
           "number": 5,
           "type": "PG",
+          "topic": "Pancasila dan Sila-silanya",
+          "difficulty": "mudah",
           "question": "Jumlah sila dalam Pancasila adalah …",
           "options": [
             {
@@ -2399,6 +2619,8 @@
           "id": "08-06",
           "number": 6,
           "type": "PG",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "sedang",
           "question": "Sikap yang sesuai dengan sila Persatuan Indonesia adalah …",
           "options": [
             {
@@ -2425,6 +2647,8 @@
           "id": "08-07",
           "number": 7,
           "type": "PG",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "mudah",
           "question": "Saat upacara bendera, sikap kita sebaiknya …",
           "options": [
             {
@@ -2451,6 +2675,8 @@
           "id": "08-08",
           "number": 8,
           "type": "PG",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "mudah",
           "question": "Hari Kemerdekaan Indonesia diperingati setiap …",
           "options": [
             {
@@ -2477,6 +2703,8 @@
           "id": "08-09",
           "number": 9,
           "type": "PG",
+          "topic": "Pancasila dan Sila-silanya",
+          "difficulty": "sulit",
           "question": "Kepala banteng merupakan simbol sila ke- …",
           "options": [
             {
@@ -2503,6 +2731,8 @@
           "id": "08-10",
           "number": 10,
           "type": "PG",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "sedang",
           "question": "Contoh gotong royong di sekolah adalah …",
           "options": [
             {
@@ -2529,6 +2759,8 @@
           "id": "08-11",
           "number": 11,
           "type": "BS",
+          "topic": "Simbol Negara",
+          "difficulty": "mudah",
           "question": "Bendera Merah Putih adalah bendera Indonesia.",
           "options": [
             {
@@ -2547,6 +2779,8 @@
           "id": "08-12",
           "number": 12,
           "type": "BS",
+          "topic": "Simbol Negara",
+          "difficulty": "sedang",
           "question": "Garuda Pancasila memiliki lima simbol pada perisainya.",
           "options": [
             {
@@ -2565,6 +2799,8 @@
           "id": "08-13",
           "number": 13,
           "type": "ISIAN",
+          "topic": "Simbol Negara",
+          "difficulty": "sedang",
           "question": "Sebutkan warna bendera Indonesia.",
           "options": [],
           "correct_answer": "merah putih",
@@ -2574,6 +2810,8 @@
           "id": "08-14",
           "number": 14,
           "type": "ISIAN",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "sedang",
           "question": "Siapa presiden pertama Indonesia?",
           "options": [],
           "correct_answer": "Soekarno",
@@ -2583,6 +2821,8 @@
           "id": "08-15",
           "number": 15,
           "type": "ISIAN",
+          "topic": "Persatuan dan Kemerdekaan",
+          "difficulty": "sulit",
           "question": "Sebutkan satu contoh sikap menjaga persatuan.",
           "options": [],
           "correct_answer": "rukun",

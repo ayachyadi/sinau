@@ -43,7 +43,7 @@ export default function OnboardingForm({ user, onComplete }) {
   return (
     <form onSubmit={handleSubmit} className="flex w-full flex-col gap-4">
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Nama anak</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Nama anak</label>
         <input
           className="input-field"
           value={childName}
@@ -53,7 +53,7 @@ export default function OnboardingForm({ user, onComplete }) {
       </div>
 
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">Kelas</label>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">Kelas</label>
         <select className="input-field" value={grade} onChange={(e) => setGrade(e.target.value)}>
           {GRADE_OPTIONS.map((g) => (
             <option key={g.value} value={g.value}>
@@ -64,8 +64,8 @@ export default function OnboardingForm({ user, onComplete }) {
       </div>
 
       <div>
-        <label className="mb-1 block text-sm font-medium text-brand-800">
-          Foto profil anak <span className="text-brand-400">(opsional)</span>
+        <label className="mb-1 block text-sm font-medium text-neutral-800">
+          Foto profil anak <span className="text-neutral-400">(opsional)</span>
         </label>
         <input
           type="file"

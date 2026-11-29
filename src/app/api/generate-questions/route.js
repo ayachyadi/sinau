@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { GoogleGenAI, Type } from "@google/genai";
 import { generateId } from "@/lib/id";
+import { generateWithRetry, isRetryableError } from "@/lib/geminiRetry";
+import { getCallerFromRequest } from "@/lib/firebaseAdmin";
+import { canManageQuestionBank } from "@/lib/roles";
 
 // Server-only route: the Gemini API key never reaches the client.
 export const runtime = "nodejs";
@@ -22,6 +25,8 @@ const responseSchema = {
         properties: {
           type: { type: Type.STRING, enum: ["PG", "BS", "ISIAN"] },
           question: { type: Type.STRING },
+          topic: { type: Type.STRING },
+          difficulty: { type: Type.STRING, enum: ["mudah", "sedang", "sulit"] },
           options: {
             type: Type.ARRAY,
             items: {
@@ -44,36 +49,19 @@ const responseSchema = {
 };
 
 const VALID_TYPES = ["PG", "BS", "ISIAN"];
-
-function isRetryableError(err) {
-  const status = err?.status || err?.code || err?.error?.code;
-  const message = err?.message || err?.error?.message || "";
-  return status === 503 || status === 429 || /UNAVAILABLE|overloaded|RESOURCE_EXHAUSTED/i.test(message);
-}
-
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-// Gemini occasionally returns 503 (model overloaded) or 429 (rate limited) —
-// both are transient, so a short backoff-and-retry clears most of them
-// without the admin needing to manually tap "Buat Soal dengan AI" again.
-async function generateWithRetry(ai, params, maxRetries = 2) {
-  let lastErr;
-  for (let attempt = 0; attempt <= maxRetries; attempt++) {
-    try {
-      return await ai.models.generateContent(params);
-    } catch (err) {
-      lastErr = err;
-      if (!isRetryableError(err) || attempt === maxRetries) throw err;
-      await sleep(1000 * 2 ** attempt); // 1s, then 2s
-    }
-  }
-  throw lastErr;
-}
+const VALID_DIFFICULTIES = ["mudah", "sedang", "sulit"];
 
 export async function POST(request) {
   try {
+    // Security boundary: only authenticated teachers/admins may use the
+    // question generator because it consumes the server-side Gemini API key.
+    const caller = await getCallerFromRequest(request);
+    if (!caller) {
+      return NextResponse.json({ error: "Autentikasi diperlukan." }, { status: 401 });
+    }
+    if (!canManageQuestionBank(caller.role)) {
+      return NextResponse.json({ error: "Kamu tidak memiliki izin untuk membuat soal dengan AI." }, { status: 403 });
+    }
     const { imageBase64, mimeType, subjectName, gradeLabel } = await request.json();
 
     if (!imageBase64) {
@@ -93,7 +81,7 @@ export async function POST(request) {
 
     const instruction = `${REQUIRED_PROMPT}
 
-Konteks: mata pelajaran "${subjectName || "-"}" untuk ${gradeLabel || "kelas ini"}. Buat soal dalam Bahasa Indonesia berdasarkan isi gambar. Buat **minimal 3 soal untuk setiap tipe** (3 pilihan ganda, 3 benar/salah, 3 isian singkat — jadi minimal 9 soal total), atau lebih banyak lagi kalau materi pada gambar cukup kaya untuk mendukungnya; jangan berhenti di jumlah minimum jika gambar masih punya banyak fakta/konsep lain yang bisa dijadikan soal berbeda. Jika materi pada gambar benar-benar sangat terbatas, jumlah soal boleh kurang dari itu, tapi jangan mengarang informasi yang tidak ada di gambar hanya untuk memenuhi jumlah. Untuk pilihan ganda gunakan id opsi "A", "B", "C", "D" dengan 4 pilihan. Untuk benar/salah gunakan dua opsi dengan id "A" (Benar) dan "B" (Salah). Untuk isian singkat, kosongkan "options" dan isi "correct_answer" serta "correct_answer_text" dengan jawaban singkat yang sama. Ikuti skema JSON yang diberikan dengan tepat.`;
+Konteks: mata pelajaran "${subjectName || "-"}" untuk ${gradeLabel || "kelas ini"}. Buat soal dalam Bahasa Indonesia berdasarkan isi gambar. Buat **minimal 3 soal untuk setiap tipe** (3 pilihan ganda, 3 benar/salah, 3 isian singkat — jadi minimal 9 soal total), atau lebih banyak lagi kalau materi pada gambar cukup kaya untuk mendukungnya; jangan berhenti di jumlah minimum jika gambar masih punya banyak fakta/konsep lain yang bisa dijadikan soal berbeda. Jika materi pada gambar benar-benar sangat terbatas, jumlah soal boleh kurang dari itu, tapi jangan mengarang informasi yang tidak ada di gambar hanya untuk memenuhi jumlah. Untuk pilihan ganda gunakan id opsi "A", "B", "C", "D" dengan 4 pilihan. Untuk benar/salah gunakan dua opsi dengan id "A" (Benar) dan "B" (Salah). Untuk isian singkat, kosongkan "options" dan isi "correct_answer" serta "correct_answer_text" dengan jawaban singkat yang sama; jika ada sinonim atau variasi kata yang wajar untuk jawaban itu (misal "telepon" dan "ponsel"), tuliskan semuanya dipisah koma dalam satu string yang sama, contoh: "telepon, ponsel, hp". Untuk tiap soal, isi juga "topic" (topik/sub-bab singkat dari materi di gambar, misalnya "Penjumlahan" atau "Siklus Air", dalam beberapa kata) dan "difficulty" (perkiraan tingkat kesulitan soal itu sendiri: "mudah", "sedang", atau "sulit"). Ikuti skema JSON yang diberikan dengan tepat.`;
 
     let response;
     try {
@@ -148,6 +136,8 @@ Konteks: mata pelajaran "${subjectName || "-"}" untuk ${gradeLabel || "kelas ini
         options: q.type === "ISIAN" ? [] : q.options,
         correct_answer: q.correct_answer,
         correct_answer_text: q.correct_answer_text || q.correct_answer,
+        topic: (q.topic || "").trim(),
+        difficulty: VALID_DIFFICULTIES.includes(q.difficulty) ? q.difficulty : "sedang",
       }));
 
     if (questions.length === 0) {

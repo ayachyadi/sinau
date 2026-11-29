@@ -1,5 +1,5 @@
 {
-  "_readme": "Isi satu atau beberapa 'subjects'. Pilih Kelas tujuan di halaman Admin sebelum mengunggah file ini — kelas TIDAK dibaca dari dalam file ini. Hapus baris _readme ini sebelum mengunggah (opsional, akan diabaikan sistem jika dibiarkan).",
+  "_readme": "Isi satu atau beberapa 'subjects'. Pilih Kelas tujuan di halaman Admin sebelum mengunggah file ini — kelas TIDAK dibaca dari dalam file ini. Field opsional per soal: 'imageUrl' (URL gambar, boleh dikosongkan \"\"), 'topic' (sub-bab, boleh dikosongkan), 'difficulty' ('mudah' | 'sedang' | 'sulit', default 'sedang' kalau tidak diisi), 'status' ('published' | 'draft' | 'archived', default 'published' — soal 'draft'/'archived' tersimpan tapi tidak akan muncul di sesi latihan anak). Hapus baris _readme ini sebelum mengunggah (opsional, akan diabaikan sistem jika dibiarkan).",
   "subjects": [
     {
       "id": "subject-01",
@@ -11,6 +11,10 @@
           "number": 1,
           "type": "PG",
           "question": "Contoh soal pilihan ganda …",
+          "imageUrl": "",
+          "topic": "Nama sub-bab",
+          "difficulty": "sedang",
+          "status": "published",
           "options": [
             { "id": "A", "text": "Pilihan A" },
             { "id": "B", "text": "Pilihan B" },
@@ -25,6 +29,9 @@
           "number": 2,
           "type": "BS",
           "question": "Contoh soal benar/salah …",
+          "topic": "Nama sub-bab",
+          "difficulty": "mudah",
+          "status": "published",
           "options": [
             { "id": "A", "text": "Benar" },
             { "id": "B", "text": "Salah" }
@@ -37,9 +44,13 @@
           "number": 3,
           "type": "ISIAN",
           "question": "Contoh soal isian singkat …",
+          "imageUrl": "",
+          "topic": "Nama sub-bab",
+          "difficulty": "sulit",
+          "status": "published",
           "options": [],
-          "correct_answer": "jawaban",
-          "correct_answer_text": "jawaban"
+          "correct_answer": "jawaban, sinonimnya",
+          "correct_answer_text": "jawaban, sinonimnya"
         }
       ]
     }

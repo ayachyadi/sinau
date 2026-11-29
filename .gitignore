@@ -9,3 +9,4 @@ out/
 service-account.json
 README.md
 firestore.rules
+.env.local.example 
