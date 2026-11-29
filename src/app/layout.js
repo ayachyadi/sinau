@@ -3,7 +3,7 @@ import "./globals.css";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 
 export const metadata = {
-  title: "Sinau — Latihan Soal Anak",
+  title: "Sinau — Aplikasi Latihan Soal Anak",
   description: "Aplikasi latihan soal untuk anak, mendukung Pilihan Ganda, Benar/Salah, dan Isian.",
   manifest: "/manifest.json",
   appleWebApp: {
